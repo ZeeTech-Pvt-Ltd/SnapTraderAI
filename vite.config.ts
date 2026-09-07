@@ -14,13 +14,13 @@ function generateSitemap(): Plugin {
       const path = await import('path')
 
       // English path segment → { langCode → localised segment }, read straight
-      // from the locale files so there is a single source of truth.
+      // from the shared segments file so there is a single source of truth.
+      const segments = JSON.parse(
+        readFileSync(path.resolve(__dirname, 'src/i18n/segments.json'), 'utf8'),
+      ) as Record<string, Record<string, string>>
       const segmentKeys: Record<string, Record<string, string>> = {}
       for (const code of ['en', 'it', 'de', 'fr', 'es']) {
-        const json = JSON.parse(
-          readFileSync(path.resolve(__dirname, 'src/i18n/locales', `${code}.json`), 'utf8'),
-        )
-        for (const [key, value] of Object.entries(json.translation) as [string, string][]) {
+        for (const [key, value] of Object.entries(segments[code] ?? {})) {
           if (key.startsWith('path:')) {
             const english = key.slice('path:'.length)
             segmentKeys[english] ??= {}

@@ -1,35 +1,49 @@
-import { useEffect, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, type ComponentType, type ReactNode } from 'react'
 import { Route, Routes, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { pathVariants, toEnglishPath } from './i18n'
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
-import { HomePage } from './pages/HomePage'
-import { TradersPage } from './pages/TradersPage'
-import { LeaderboardPage } from './pages/LeaderboardPage'
-import { ContactPage } from './pages/ContactPage'
-import { GetStartedPage } from './pages/GetStartedPage'
-import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage'
-import { TermsConditionsPage } from './pages/TermsConditionsPage'
-import { DisclaimerPage } from './pages/DisclaimerPage'
-import { CookiePolicyPage } from './pages/CookiePolicyPage'
-import { RiskDisclosurePage } from './pages/RiskDisclosurePage'
-import { TradeAnalyzerPage } from './pages/TradeAnalyzerPage'
-import { ScalpAnalyzerPage } from './pages/ScalpAnalyzerPage'
-import { SwingTradingPage } from './pages/SwingTradingPage'
-import { StrategyBuilderPage } from './pages/StrategyBuilderPage'
-import { PatternDetectionPage } from './pages/PatternDetectionPage'
-import { RiskCalculatorPage } from './pages/RiskCalculatorPage'
-import { AcademyPage } from './pages/AcademyPage'
-import { PerformanceVerificationPage } from './pages/PerformanceVerificationPage'
-import { ThankYouPage } from './pages/ThankYouPage'
-import { WhyChoosePage } from './pages/WhyChoosePage'
-import { BlogPage } from './pages/BlogPage'
-import { BlogPostPage } from './pages/BlogPostPage'
-import { TraderDetailPage } from './pages/TraderDetailPage'
-import { StrategyBacktestingPage } from './pages/StrategyBacktestingPage'
-import { NotFoundPage } from './pages/NotFoundPage'
-import { TradingPlatformPage } from './pages/TradingPlatformPage'
+
+/** Route-level code splitting: import.meta.glob emits one chunk per page,
+    so the initial bundle only contains the layout and the visited route. */
+const pages = import.meta.glob('./pages/*Page.tsx')
+const page = (name: string) =>
+  lazy(() =>
+    pages[`./pages/${name}.tsx`]().then((m) => ({ default: (m as Record<string, ComponentType>)[name] })),
+  )
+
+const HomePage = page('HomePage')
+const TradersPage = page('TradersPage')
+const LeaderboardPage = page('LeaderboardPage')
+const ContactPage = page('ContactPage')
+const GetStartedPage = page('GetStartedPage')
+const PrivacyPolicyPage = page('PrivacyPolicyPage')
+const TermsConditionsPage = page('TermsConditionsPage')
+const DisclaimerPage = page('DisclaimerPage')
+const CookiePolicyPage = page('CookiePolicyPage')
+const RiskDisclosurePage = page('RiskDisclosurePage')
+const TradeAnalyzerPage = page('TradeAnalyzerPage')
+const ScalpAnalyzerPage = page('ScalpAnalyzerPage')
+const SwingTradingPage = page('SwingTradingPage')
+const StrategyBuilderPage = page('StrategyBuilderPage')
+const PatternDetectionPage = page('PatternDetectionPage')
+const RiskCalculatorPage = page('RiskCalculatorPage')
+const AcademyPage = page('AcademyPage')
+const PerformanceVerificationPage = page('PerformanceVerificationPage')
+const ThankYouPage = page('ThankYouPage')
+const WhyChoosePage = page('WhyChoosePage')
+const BlogPage = page('BlogPage')
+const BlogPostPage = page('BlogPostPage')
+const TraderDetailPage = page('TraderDetailPage')
+const StrategyBacktestingPage = page('StrategyBacktestingPage')
+const NotFoundPage = page('NotFoundPage')
+const TradingPlatformPage = page('TradingPlatformPage')
+
+/** Minimal fallback while a route chunk loads — matches the page backdrop. */
+function PageFallback() {
+  return <div className="min-h-screen bg-deep pt-[72px]" aria-hidden="true" />
+}
 
 /** Canonical URL of the site — change to the production domain if needed. */
 const SITE_URL = 'https://snap-traderai.com'
@@ -279,6 +293,7 @@ export default function App() {
       <Navbar />
 
       <main id="main">
+        <Suspense fallback={<PageFallback />}>
         <Routes>
           {localizedRoutes('/', <HomePage />)}
           {localizedRoutes('/traders', <TradersPage />)}
@@ -307,6 +322,7 @@ export default function App() {
           {localizedRoutes('/blog/:slug', <BlogPostPage />)}
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
+        </Suspense>
       </main>
 
       <Footer />

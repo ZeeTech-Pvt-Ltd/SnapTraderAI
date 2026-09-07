@@ -1,10 +1,11 @@
 import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
-import en from './locales/en.json'
-import it from './locales/it.json'
-import de from './locales/de.json'
-import fr from './locales/fr.json'
-import es from './locales/es.json'
+import segments from './segments.json'
+
+/** URL segment translations (path:/slug: keys) — tiny and needed
+    synchronously, so every language's URLs resolve regardless of which
+    catalog is loaded. */
+const SEGMENTS = segments as Record<string, Record<string, string>>
 
 export const SUPPORTED_LANGS = [
   { code: 'en', short: 'EN', label: 'English' },
@@ -29,11 +30,9 @@ export function getInitialLang(): string {
 
 i18n.use(initReactI18next).init({
   resources: {
-    en,
-    it,
-    de,
-    fr,
-    es,
+    // English falls back to the key itself; other catalogs load on demand
+    // below so the main bundle stays small.
+    en: { translation: {} },
   },
   lng: getInitialLang(),
   fallbackLng: 'en',
@@ -45,6 +44,28 @@ i18n.use(initReactI18next).init({
   nsSeparator: false,
 })
 
+/** Loads the catalog for `lng` on demand and re-renders once ready.
+    Non-English catalogs live in their own chunks. */
+async function ensureLocale(lng: string) {
+  if (lng === 'en') return
+  try {
+    if (!i18n.hasResourceBundle(lng, 'translation')) {
+      const mod = await import(`./locales/${lng}.json`)
+      i18n.addResourceBundle(
+        lng,
+        'translation',
+        (mod as { default: { translation: unknown } }).default.translation,
+        true,
+        true,
+      )
+      // Catalog arrived while the language is active — refresh the UI.
+      if (i18n.language === lng) await i18n.changeLanguage(lng)
+    }
+  } catch {
+    // Missing catalog — fall back to English keys
+  }
+}
+
 i18n.on('languageChanged', (lng) => {
   document.documentElement.lang = lng
   try {
@@ -52,10 +73,13 @@ i18n.on('languageChanged', (lng) => {
   } catch {
     // ignore persistence errors
   }
+  ensureLocale(lng)
 })
 
 // Apply the persisted/initial language to the <html> tag immediately
 document.documentElement.lang = i18n.language
+// Fetch the active catalog right away (no-op for English)
+ensureLocale(i18n.language)
 
 /** Splits a translated sentence into [head, tail] so the tail can carry
     special styling (gradient / accent). Handles French-style spaces before
@@ -76,8 +100,7 @@ export function splitStyledTail(sentence: string, tailWords = 1): [string, strin
 /** Localised URL slug for the given English slug; falls back to the slug
     itself when no translation exists (e.g. for English). */
 export function localizedSlug(slug: string): string {
-  const key = `slug:${slug}`
-  return i18n.exists(key) ? i18n.t(key) : slug
+  return SEGMENTS[i18n.language]?.[`slug:${slug}`] ?? slug
 }
 
 /** Resolves a URL slug — written in any supported language — back to its
@@ -85,7 +108,9 @@ export function localizedSlug(slug: string): string {
 export function resolveLocalizedSlug(englishSlugs: string[], urlSlug: string): string | undefined {
   return englishSlugs.find((candidate) => {
     if (candidate === urlSlug) return true
-    return SUPPORTED_LANGS.some((lang) => i18n.t(`slug:${candidate}`, { lng: lang.code }) === urlSlug)
+    return SUPPORTED_LANGS.some(
+      (lang) => SEGMENTS[lang.code]?.[`slug:${candidate}`] === urlSlug,
+    )
   })
 }
 
@@ -120,7 +145,7 @@ const SEGMENT_KEYS: Record<string, string> = {
 function localizedSegment(segment: string, lng: string): string {
   const key = SEGMENT_KEYS[segment]
   if (!key) return segment
-  return i18n.exists(key, { lng }) ? i18n.t(key, { lng }) : segment
+  return SEGMENTS[lng]?.[key] ?? segment
 }
 
 /** Localised path for the current language: '/leaderboard' → '/classifica'
