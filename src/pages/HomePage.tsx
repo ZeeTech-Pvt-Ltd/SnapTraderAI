@@ -13,28 +13,31 @@ import { Stats } from '../components/sections/Stats'
 import { Testimonials } from '../components/sections/Testimonials'
 import { Faq } from '../components/sections/Faq'
 import { CtaBanner } from '../components/sections/CtaBanner'
+import { LazySection } from '../components/ui/LazySection'
 
 /** Homepage journey: promise → how it works → tools → live proof
     (leaderboard) → markets → why us → mid-page CTA → objections →
-    trust → stats → social proof → FAQ → closing CTA. */
+    trust → stats → social proof → FAQ → closing CTA.
+    Sections below the hero mount lazily so first paint and hydration
+    only pay for what the visitor can actually see. */
 export function HomePage() {
   return (
     <>
       <Hero />
-      <TrustStrip />
-      <TickerTape />
-      <AgentsBoard />
-      <HowItWorks />
-      <Tools />
-      <MarketTicker />
-      <Features />
-      <MidPageCta />
-      <CanCannot />
-      <DataTransparency />
-      <Stats />
-      <Testimonials />
-      <Faq />
-      <CtaBanner />
+      <LazySection><TrustStrip /></LazySection>
+      <LazySection><TickerTape /></LazySection>
+      <LazySection id="agents"><AgentsBoard /></LazySection>
+      <LazySection id="how-it-works"><HowItWorks /></LazySection>
+      <LazySection id="tools"><Tools /></LazySection>
+      <LazySection id="markets"><MarketTicker /></LazySection>
+      <LazySection id="why-snap"><Features /></LazySection>
+      <LazySection><MidPageCta /></LazySection>
+      <LazySection><CanCannot /></LazySection>
+      <LazySection><DataTransparency /></LazySection>
+      <LazySection><Stats /></LazySection>
+      <LazySection><Testimonials /></LazySection>
+      <LazySection id="faq"><Faq /></LazySection>
+      <LazySection id="get-started"><CtaBanner /></LazySection>
     </>
   )
 }
