@@ -13,6 +13,11 @@ const page = (name: string) =>
     pages[`./pages/${name}.tsx`]().then((m) => ({ default: (m as Record<string, ComponentType>)[name] })),
   )
 
+// Warm the homepage chunk right away so it downloads in parallel with the
+// main bundle instead of after hydration starts (same chunk the lazy
+// route will use — no duplicate fetch).
+void pages['./pages/HomePage.tsx']()
+
 const HomePage = page('HomePage')
 const TradersPage = page('TradersPage')
 const LeaderboardPage = page('LeaderboardPage')
