@@ -51,6 +51,9 @@ export function Hero() {
         <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-2 lg:gap-20">
           {/* Copy */}
           <div className="pt-6 md:pt-10">
+            {/* No Reveal wrapper here: the static hero shell in index.html
+                already painted this content, so it must appear instantly to
+                avoid a visible blink when React takes over. */}
             <h1 className="mb-6 max-w-[640px] text-4xl font-black leading-[1.08] tracking-tight md:text-5xl lg:text-[3.4rem]">
               {t('SnapTrader AI: Turn Any Chart Into a Clear Trading Plan')}
             </h1>

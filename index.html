@@ -108,7 +108,38 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Static above-the-fold shell: paints as soon as CSS arrives so FCP
+           and LCP don't wait for the JS bundle. Replaced synchronously by the
+           React tree; the inline script below removes it on non-homepage
+           routes and for saved non-English languages. -->
+      <div class="bg-deep">
+        <div class="mx-auto max-w-container px-4 pt-[calc(72px+4rem)] md:px-6">
+          <h1 class="mb-6 max-w-[640px] text-4xl font-black leading-[1.08] tracking-tight text-ink md:text-5xl">
+            SnapTrader AI: Turn Any Chart Into a Clear Trading Plan
+          </h1>
+          <p class="mb-9 max-w-[540px] text-lg leading-relaxed text-muted-dark">
+            Stop guessing your charts. SnapTrader AI reads any screenshot
+            instantly, flags bullish or bearish setups and hands you a clear
+            entry and exit plan.
+          </p>
+          <div class="mb-8 flex flex-wrap gap-4">
+            <a href="/get-started" class="btn btn-primary btn-lg">Start Analyzing Free</a>
+            <a href="/#how-it-works" class="btn btn-outline btn-lg">See How It Works</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      // English homepage only: clear the shell elsewhere so other routes and
+      // saved non-English languages render exactly as before.
+      try {
+        var lang = localStorage.getItem('snaptrader-lang');
+        if ((lang && lang !== 'en') || location.pathname !== '/') {
+          document.getElementById('root').textContent = '';
+        }
+      } catch (e) {}
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
