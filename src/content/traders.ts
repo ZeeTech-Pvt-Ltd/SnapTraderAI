@@ -172,7 +172,7 @@ export interface TraderStats {
 }
 
 /** Deterministic demo stats seeded from the agent id, so values are stable
-    across renders. Illustrative only — the xlsx contains no performance data. */
+    across renders. Illustrative only - the xlsx contains no performance data. */
 function hashSeed(s: string): number {
   let h = 0
   for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0
@@ -181,7 +181,7 @@ function hashSeed(s: string): number {
 
 export function traderStats(t: Trader): TraderStats {
   const h = hashSeed(t.id)
-  // Note: use >>> (unsigned shift) — >> treats the hash as signed int32
+  // Note: use >>> (unsigned shift) - >> treats the hash as signed int32
   const totalReturn = Number(((h % 900) / 10 - 45 + (h % 5) * 0.3).toFixed(2))
   const totalProfit = Math.round(totalReturn * 50)
   const floatingPnl = h % 4 === 0 ? Number(((h % 90) / 10).toFixed(2)) : 0

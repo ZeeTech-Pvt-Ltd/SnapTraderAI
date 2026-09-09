@@ -61,7 +61,7 @@ export function Testimonials() {
         <Reveal>
           <SectionHeader
             title={t('Real Feedback From Platform Users')}
-            description={t('Individual experiences — trading outcomes vary.')}
+            description={t('Individual experiences - trading outcomes vary.')}
           />
         </Reveal>
 

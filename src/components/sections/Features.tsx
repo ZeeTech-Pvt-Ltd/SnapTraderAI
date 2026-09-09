@@ -6,7 +6,7 @@ import { SectionHeader } from '../ui/SectionHeader'
 
 const CHECKLIST = [
   'No registration fees, hidden charges or commissions',
-  'Beginner-friendly — start small while you learn',
+  'Beginner-friendly - start small while you learn',
   'Built for any device with a stable connection',
 ]
 
@@ -17,12 +17,12 @@ export function Features() {
       <div className="mx-auto max-w-container px-4 md:px-6">
         <Reveal>
           <SectionHeader
-            title={t('Built for Traders Who Want an Edge — Without the Hype')}
+            title={t('Built for Traders Who Want an Edge - Without the Hype')}
             description={t("Advanced chart analysis, risk controls and education in one place. Here's what sets the platform apart.")}
           />
         </Reveal>
 
-        {/* Bento grid — varied spans to break the uniform card rhythm */}
+        {/* Bento grid - varied spans to break the uniform card rhythm */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((feature, i) => {
             const isWide = i === 0
@@ -102,7 +102,7 @@ export function Features() {
                 <span className="text-gradient-brand">{t('Modifiable Settings')}</span>
               </h3>
               <p className="mb-6 text-base leading-relaxed text-muted-dark md:text-lg">
-                {t('Automated features with adjustable settings let you trade according to your style and preferences — scalp the minutes or swing the weeks.')}
+                {t('Automated features with adjustable settings let you trade according to your style and preferences - scalp the minutes or swing the weeks.')}
               </p>
               <ul className="space-y-3">
                 {CHECKLIST.map((item) => (
@@ -170,7 +170,7 @@ export function Features() {
                 </p>
               </div>
               <p className="mt-2 font-mono text-[8px] text-ink-soft/50">
-                {t('Illustrative — not actual performance.')}
+                {t('Illustrative - not actual performance.')}
               </p>
             </div>
           </div>

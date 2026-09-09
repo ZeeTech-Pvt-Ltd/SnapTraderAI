@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { markets } from '../content/markets'
 
-/** Scrolling live-market tape — decorative motion strip. */
+/** Scrolling live-market tape - decorative motion strip. */
 export function TickerTape() {
   const { t } = useTranslation()
   // Duplicate the list once so the -50% marquee loop is seamless

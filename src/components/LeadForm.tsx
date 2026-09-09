@@ -68,7 +68,7 @@ export function LeadForm({ submitLabel, formHeading, formName }: LeadFormProps) 
   const itiRef = useRef<ReturnType<typeof intlTelInput> | null>(null)
   const navigate = useNavigate()
 
-  // International phone input — same widget as the reference site.
+  // International phone input - same widget as the reference site.
   // Defaults to UK, then refines the country from the visitor's IP.
   useEffect(() => {
     const input = phoneRef.current
@@ -94,7 +94,7 @@ export function LeadForm({ submitLabel, formHeading, formName }: LeadFormProps) 
         }
       })
       .catch(() => {
-        // Offline or blocked — keep the UK default
+        // Offline or blocked - keep the UK default
       })
 
     return () => {
@@ -143,7 +143,7 @@ export function LeadForm({ submitLabel, formHeading, formName }: LeadFormProps) 
     if (status === 'sending') return
 
     const errs = validate()
-    // Always replace the whole set — this also clears stale errors
+    // Always replace the whole set - this also clears stale errors
     setErrors(errs)
     if (Object.keys(errs).length > 0) {
       return
@@ -201,7 +201,7 @@ export function LeadForm({ submitLabel, formHeading, formName }: LeadFormProps) 
             backendMessage = json.message ?? ''
           }
         } catch {
-          // Not JSON — assume the submission was accepted
+          // Not JSON - assume the submission was accepted
         }
       }
       if (!ok) {
@@ -312,7 +312,7 @@ export function LeadForm({ submitLabel, formHeading, formName }: LeadFormProps) 
         <FieldError message={errors.phone} />
       </div>
 
-      {/* Honeypot — hidden from humans, catches bots */}
+      {/* Honeypot - hidden from humans, catches bots */}
       <input
         type="text"
         name="website"

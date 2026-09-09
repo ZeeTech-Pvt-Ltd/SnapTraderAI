@@ -100,7 +100,7 @@ export function PatternDetectionPage() {
                 {head} <span className="text-gradient-brand">{tail}</span>
               </h1>
               <p className="mb-3 text-lg font-semibold leading-relaxed text-ink">
-                {t('Every chart tells a story before it moves. The problem is timing — by the time a breakout looks obvious on screen, the best entry has usually gone.')}
+                {t('Every chart tells a story before it moves. The problem is timing - by the time a breakout looks obvious on screen, the best entry has usually gone.')}
               </p>
               <p className="mb-8 max-w-[540px] text-lg leading-relaxed text-muted-dark">
                 {t("Our pattern detection engine watches the charts so you don't have to. It scans price and volume across every market and timeframe you follow, flags formations the moment they qualify, and shows how that setup has resolved historically.")}
@@ -227,7 +227,7 @@ export function PatternDetectionPage() {
         </div>
       </section>
 
-      {/* How It Works — horizontal timeline */}
+      {/* How It Works - horizontal timeline */}
       <section className="bg-deep py-20 lg:py-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <Reveal>
@@ -305,7 +305,7 @@ export function PatternDetectionPage() {
           <Reveal>
             <SectionHeader
               title={t('Trade the Setup, Not the Guesswork')}
-              description={t('Pattern detection doesn’t remove risk — it removes the hours spent hunting for setups and the bias that creeps in when you want a trade to work. You control position size and risk. The engine decides what’s worth your attention.')}
+              description={t('Pattern detection doesn’t remove risk - it removes the hours spent hunting for setups and the bias that creeps in when you want a trade to work. You control position size and risk. The engine decides what’s worth your attention.')}
             />
             <p className="mb-8 text-lg font-semibold text-ink md:text-xl">
               {t('Open your free account and see what today’s charts are shaping up to do.')}

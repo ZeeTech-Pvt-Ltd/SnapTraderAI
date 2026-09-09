@@ -21,7 +21,7 @@ const TRUST_PILLARS = [
     icon: Scale,
     title: 'Regulatory Alignment',
     description:
-      'Built with FCA principles in mind. Snap Trader AI is a research platform — not a regulated financial services firm.',
+      'Built with FCA principles in mind. Snap Trader AI is a research platform - not a regulated financial services firm.',
   },
 ]
 

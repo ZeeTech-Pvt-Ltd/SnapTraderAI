@@ -91,7 +91,7 @@ export function HeroTerminal() {
       }
     >
       <div className="flex">
-        {/* {t('Watchlist')} — desktop only to keep the hero airy on small screens */}
+        {/* {t('Watchlist')} - desktop only to keep the hero airy on small screens */}
         <aside className="hidden w-[130px] shrink-0 flex-col border-r border-border bg-[#F4F8FC] sm:flex">
           <p className="mb-1 px-3 pt-3 text-[8px] font-bold uppercase tracking-[0.15em] text-ink-soft/60">
             {t('Watchlist')}
@@ -140,7 +140,7 @@ export function HeroTerminal() {
             <span className="cursor-blink ml-0.5 inline-block h-2.5 w-[3px] bg-accent align-middle" />
           </div>
 
-          {/* Results grid — four key levels, roomier cells */}
+          {/* Results grid - four key levels, roomier cells */}
           <div className="grid grid-cols-4 gap-2">
             {[
               { k: t('TREND'), v: t('Bullish'), c: 'text-success' },
@@ -181,7 +181,7 @@ export function HeroTerminal() {
       </div>
       <div className="flex items-center justify-between border-t border-border bg-[#F4F8FC] px-4 py-1.5 font-mono text-[8px] text-ink-soft/60">
         <span>{t('DATA LABEL: LIVE · SOURCE: VERIFIED FEED')}</span>
-        <span className="hidden sm:inline">{t('Analysis is an observation — not financial advice')}</span>
+        <span className="hidden sm:inline">{t('Analysis is an observation - not financial advice')}</span>
       </div>
     </TerminalFrame>
   )

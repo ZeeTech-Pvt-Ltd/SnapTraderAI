@@ -14,10 +14,10 @@ const SECTIONS: LegalSection[] = [
     title: 'How We Use Cookies',
     paragraphs: ['We use the following categories of cookies:'],
     list: [
-      'Essential cookies — keep the site working, including login sessions and security features.',
-      'Preference cookies — remember your settings, such as language and display choices.',
-      'Analytics cookies — help us understand which pages are visited and how users move through the site, so we can improve it.',
-      'Marketing cookies — used to show relevant offers and measure campaign performance.',
+      'Essential cookies - keep the site working, including login sessions and security features.',
+      'Preference cookies - remember your settings, such as language and display choices.',
+      'Analytics cookies - help us understand which pages are visited and how users move through the site, so we can improve it.',
+      'Marketing cookies - used to show relevant offers and measure campaign performance.',
     ],
   },
   {
@@ -29,7 +29,7 @@ const SECTIONS: LegalSection[] = [
   {
     title: 'Managing Cookies',
     paragraphs: [
-      'You can control and delete cookies through your browser settings at any time. You may also block cookies entirely — but please note that some parts of the site may not function correctly without them.',
+      'You can control and delete cookies through your browser settings at any time. You may also block cookies entirely - but please note that some parts of the site may not function correctly without them.',
     ],
   },
   {
@@ -95,7 +95,7 @@ export function CookiePolicyPage() {
           .
         </p>
       }
-      note="Note: Trading Forex, CFDs, cryptocurrencies and other financial instruments involves significant risk of loss. Cookie preferences do not affect this risk — trade only with capital you can afford to lose."
+      note="Note: Trading Forex, CFDs, cryptocurrencies and other financial instruments involves significant risk of loss. Cookie preferences do not affect this risk - trade only with capital you can afford to lose."
     />
   )
 }

@@ -7,7 +7,7 @@ const SECTIONS: LegalSection[] = [
   {
     title: 'Information We Collect',
     paragraphs: [
-      'We collect information at the point you provide it. When you contact us directly — for example through our contact page or support email — we may collect your name, email address, phone number, and the contents of your message. When you create an account or request access to the platform, we may ask for contact details including your name, company, address, email address and telephone number.',
+      'We collect information at the point you provide it. When you contact us directly - for example through our contact page or support email - we may collect your name, email address, phone number, and the contents of your message. When you create an account or request access to the platform, we may ask for contact details including your name, company, address, email address and telephone number.',
       'We also collect limited technical information automatically, such as device type, browser, and pages visited, to keep the platform secure and working correctly.',
     ],
   },
@@ -29,7 +29,7 @@ const SECTIONS: LegalSection[] = [
   {
     title: 'Data Protection and Security',
     paragraphs: [
-      'We use industry-standard safeguards — including encryption at rest and in transit, access controls, and regular security reviews — to protect your personal information.',
+      'We use industry-standard safeguards - including encryption at rest and in transit, access controls, and regular security reviews - to protect your personal information.',
       'However, no method of transmission over the internet or electronic storage is completely secure, and we cannot guarantee absolute security.',
     ],
   },
@@ -103,7 +103,7 @@ export function PrivacyPolicyPage() {
           .
         </p>
       }
-      note="Note: Snap Trader AI is a research and analysis platform — not a broker and not a regulated financial services firm. This policy applies to our website and platform; it does not apply to any broker you may choose to trade through."
+      note="Note: Snap Trader AI is a research and analysis platform - not a broker and not a regulated financial services firm. This policy applies to our website and platform; it does not apply to any broker you may choose to trade through."
     />
   )
 }

@@ -315,7 +315,7 @@ export function TradersPage() {
 
           <Reveal>
             <p className="mt-6 text-center font-mono text-[11px] text-ink-soft/70">
-              {t('Performance figures are illustrative demo data — the roster (agents, markets, strategies and models) comes from Agents.xlsx. No agent guarantees trading results.')}
+              {t('Performance figures are illustrative demo data - the roster (agents, markets, strategies and models) comes from Agents.xlsx. No agent guarantees trading results.')}
             </p>
           </Reveal>
         </div>
@@ -329,7 +329,7 @@ export function TradersPage() {
               {ctaHead} <span className="text-gradient-brand">{ctaTail}</span>
             </h2>
             <p className="mb-6 text-muted-dark">
-              {t('Upload a chart and let the right agent for your market do the heavy lifting — signals with confidence scores, always labelled.')}
+              {t('Upload a chart and let the right agent for your market do the heavy lifting - signals with confidence scores, always labelled.')}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Button to="/leaderboard" size="lg" className="group">

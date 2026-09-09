@@ -50,7 +50,7 @@ export function CountUp({
           const start = performance.now()
           const tick = (now: number) => {
             const t = Math.min((now - start) / duration, 1)
-            // easeOutExpo — fast start, gentle landing
+            // easeOutExpo - fast start, gentle landing
             const eased = t === 1 ? 1 : 1 - Math.pow(2, -10 * t)
             setDisplay(format(target * eased))
             if (t < 1) raf = requestAnimationFrame(tick)

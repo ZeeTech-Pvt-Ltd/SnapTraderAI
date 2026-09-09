@@ -26,7 +26,7 @@ const FEATURES: FeatureBlock[] = [
     title: 'Decisions in Milliseconds',
     points: [
       'Live scanning across forex, crypto, indices, and commodities',
-      'Signals fire the moment conditions line up — no lag, no hesitation',
+      'Signals fire the moment conditions line up - no lag, no hesitation',
       'Automated entries and exits, so setups don’t slip away while you sleep',
     ],
   },
@@ -43,7 +43,7 @@ const FEATURES: FeatureBlock[] = [
     icon: Eye,
     title: 'Full Transparency, Nothing Hidden',
     points: [
-      'Public performance history — the wins and the losses',
+      'Public performance history - the wins and the losses',
       'See the reason behind every trade: the signal, the logic, the risk taken',
       'No black boxes, no surprise fees, no lock-in contracts',
     ],
@@ -62,7 +62,7 @@ const FEATURES: FeatureBlock[] = [
     icon: Wallet,
     title: 'Your Money Stays Yours',
     points: [
-      'Funds remain in your own brokerage account — we never hold them',
+      'Funds remain in your own brokerage account - we never hold them',
       'Withdraw whenever you want, no waiting periods',
       'Bank-grade encryption and two-factor authentication as standard',
       'One-click kill switch to stop all activity instantly',
@@ -110,7 +110,7 @@ export function WhyChoosePage() {
               {t('Markets move in seconds. Most traders react in minutes.')}
             </p>
             <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-muted-dark">
-              {t("SnapTrader AI closes that gap — scanning, deciding, and executing while the opportunity is still on the table. Here's what makes it different.")}
+              {t("SnapTrader AI closes that gap - scanning, deciding, and executing while the opportunity is still on the table. Here's what makes it different.")}
             </p>
             <Button to="/get-started" size="lg" className="group">
               {t('Start on Your Terms')}
@@ -120,7 +120,7 @@ export function WhyChoosePage() {
         </div>
       </section>
 
-      {/* Feature blocks — alternating split rows */}
+      {/* Feature blocks - alternating split rows */}
       {FEATURES.map((feature, i) => (
         <section
           key={feature.title}
@@ -176,7 +176,7 @@ export function WhyChoosePage() {
                 </div>
                 <ul className="space-y-3.5">
                   {[
-                    'Three-step setup — connect, choose a risk level, activate',
+                    'Three-step setup - connect, choose a risk level, activate',
                     'Preset strategies ready to run out of the box',
                     'Plain-English dashboard with zero jargon',
                   ].map((point) => (
@@ -214,7 +214,7 @@ export function WhyChoosePage() {
         </div>
       </section>
 
-      {/* Built for Traders Who Value Their Time — table */}
+      {/* Built for Traders Who Value Their Time - table */}
       <section className="bg-deep py-20 lg:py-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <Reveal>
@@ -257,7 +257,7 @@ export function WhyChoosePage() {
             <SectionHeader title={t('Start on Your Terms')} />
             <ul className="mx-auto mb-10 max-w-xl space-y-3 pl-5 text-left lg:pl-0">
               {[
-                'Free demo mode — test everything with zero capital at risk',
+                'Free demo mode - test everything with zero capital at risk',
                 'Upgrade, downgrade, or cancel whenever you like',
                 'Clear, flat pricing with no hidden performance cuts',
               ].map((point) => (
@@ -268,7 +268,7 @@ export function WhyChoosePage() {
               ))}
             </ul>
             <p className="mb-4 text-lg font-semibold leading-relaxed text-ink md:text-xl">
-              {t('Trading is a game of speed, discipline, and data. SnapTrader AI gives you all three — in one platform.')}
+              {t('Trading is a game of speed, discipline, and data. SnapTrader AI gives you all three - in one platform.')}
             </p>
             <p className="mb-8 text-muted-dark">
               {t('Create your free account and see your first AI-generated signal in under five minutes.')}

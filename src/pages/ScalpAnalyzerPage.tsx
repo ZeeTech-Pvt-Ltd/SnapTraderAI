@@ -69,7 +69,7 @@ export function ScalpAnalyzerPage() {
 
   // Gradient covers the tail of each headline in every language.
   const [heroHead, heroTail] = splitStyledTail(
-    t('AI Scalp Analyzer — Read 1M & 5M Setups in Seconds'),
+    t('AI Scalp Analyzer - Read 1M & 5M Setups in Seconds'),
     1,
   )
   const [ctaHead, ctaTail] = splitStyledTail(t('Start Analyzing'), 1)
@@ -93,7 +93,7 @@ export function ScalpAnalyzerPage() {
                 {t('Scalping punishes hesitation. By the time you finish drawing levels on a 1-minute chart, the candle you wanted is already closed.')}
               </p>
               <p className="mb-8 max-w-[540px] text-lg leading-relaxed text-muted-dark">
-                {t('The AI Scalp Analyzer compresses that work into seconds. It reads the structure on your fast timeframes, checks whether momentum and volume actually agree, and hands you a plan you can act on — or skip.')}
+                {t('The AI Scalp Analyzer compresses that work into seconds. It reads the structure on your fast timeframes, checks whether momentum and volume actually agree, and hands you a plan you can act on - or skip.')}
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button to="/get-started" size="lg" className="group">
@@ -203,7 +203,7 @@ export function ScalpAnalyzerPage() {
                     {/* Verdict stamp */}
                     <div className="flex items-center justify-between">
                       <p className="font-mono text-[10px] text-ink-soft">
-                        {t('The easy money may already be gone — consider waiting for the pullback.')}
+                        {t('The easy money may already be gone - consider waiting for the pullback.')}
                       </p>
                       <span className="shrink-0 -rotate-3 rounded-md border-2 border-success/50 px-3 py-1.5 font-mono text-[10px] font-black uppercase tracking-widest text-success">
                         {t('Act or Skip')}
@@ -217,7 +217,7 @@ export function ScalpAnalyzerPage() {
         </div>
       </section>
 
-      {/* What You Get Back — report receipt */}
+      {/* What You Get Back - report receipt */}
       <section className="border-y border-border bg-navy py-20 lg:py-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
@@ -287,7 +287,7 @@ export function ScalpAnalyzerPage() {
         </div>
       </section>
 
-      {/* Built For Fast Timeframes — split visual */}
+      {/* Built For Fast Timeframes - split visual */}
       <section className="bg-deep py-20 lg:py-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
@@ -365,7 +365,7 @@ export function ScalpAnalyzerPage() {
         </div>
       </section>
 
-      {/* Why Traders Use It — numbered cards */}
+      {/* Why Traders Use It - numbered cards */}
       <section className="border-t border-border bg-navy py-20 lg:py-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <Reveal>
@@ -395,7 +395,7 @@ export function ScalpAnalyzerPage() {
         </div>
       </section>
 
-      {/* Use It As A Filter, Not A Signal — pull quote */}
+      {/* Use It As A Filter, Not A Signal - pull quote */}
       <section className="border-t border-border bg-deep py-20 lg:py-28">
         <div className="mx-auto max-w-3xl px-4 md:px-6">
           <Reveal>
@@ -405,7 +405,7 @@ export function ScalpAnalyzerPage() {
             />
             <SectionHeader
               title={t('Use It As A Filter, Not A Signal')}
-              description={t('The AI Scalp Analyzer is a pre-entry checkpoint. It tells you whether a setup meets your standard — you still decide, size, and manage the trade.')}
+              description={t('The AI Scalp Analyzer is a pre-entry checkpoint. It tells you whether a setup meets your standard - you still decide, size, and manage the trade.')}
             />
             <p className="border-x-2 border-accent/30 px-6 text-lg font-semibold leading-relaxed text-ink md:text-xl">
               {t('Traders who improve fastest use it to say no more often, not to click buy more often.')}

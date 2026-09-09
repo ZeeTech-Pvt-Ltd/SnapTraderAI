@@ -12,7 +12,7 @@ export function CanCannot() {
       <div className="mx-auto max-w-container px-4 md:px-6">
         <Reveal>
           <SectionHeader
-            title={t('What Snap Trader AI Can Help With — And What It Cannot Do')}
+            title={t('What Snap Trader AI Can Help With - And What It Cannot Do')}
             description={t("Honest expectations build better traders. Here's the reality, in plain language.")}
           />
         </Reveal>

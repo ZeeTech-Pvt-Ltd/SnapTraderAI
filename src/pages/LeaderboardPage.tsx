@@ -310,7 +310,7 @@ export function LeaderboardPage() {
             </div>
 
             <p className="mt-6 text-center font-mono text-[11px] text-ink-soft/70">
-              {t('Performance figures are illustrative demo data — the roster comes from Agents.xlsx. Rankings change with live data. No agent guarantees trading results.')}
+              {t('Performance figures are illustrative demo data - the roster comes from Agents.xlsx. Rankings change with live data. No agent guarantees trading results.')}
             </p>
           </Reveal>
         </div>
@@ -324,7 +324,7 @@ export function LeaderboardPage() {
               {ctaHead} <span className="text-gradient-brand">{ctaTail}</span>
             </h2>
             <p className="mb-6 text-muted-dark">
-              {t('See the full roster with strategy details and performance graphs — or head back home to see the analysis in action.')}
+              {t('See the full roster with strategy details and performance graphs - or head back home to see the analysis in action.')}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Button to="/traders" size="lg" className="group">

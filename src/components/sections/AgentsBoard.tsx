@@ -35,7 +35,7 @@ function FollowButton() {
 
 export function AgentsBoard() {
   const { t } = useTranslation()
-  // First 7 rows of the leaderboard — same default order (Roster Order)
+  // First 7 rows of the leaderboard - same default order (Roster Order)
   const top = useMemo(
     () =>
       [...traders]
@@ -50,12 +50,12 @@ export function AgentsBoard() {
         <Reveal>
           <SectionHeader
             title={t('Compare Agents by Performance, Transparency and Risk')}
-            description={t("The top 7 agents right now — full rankings on the leaderboard, with every agent's data source and risk profile shown.")}
+            description={t("The top 7 agents right now - full rankings on the leaderboard, with every agent's data source and risk profile shown.")}
           />
         </Reveal>
 
         <Reveal>
-          {/* Same table as the Leaderboard page — first 7 rows */}
+          {/* Same table as the Leaderboard page - first 7 rows */}
           <div className="hidden overflow-hidden rounded-2xl border border-border bg-navy shadow-card lg:block">
             <div
               className={`grid ${GRID} items-center gap-2 border-b border-border bg-medium-navy/60 px-5 py-3.5 font-mono text-[10px] font-bold uppercase tracking-[0.1em] text-ink-soft`}

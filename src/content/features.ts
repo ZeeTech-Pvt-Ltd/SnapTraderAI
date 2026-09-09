@@ -37,13 +37,13 @@ export const features: Feature[] = [
     icon: Shield,
     title: 'Limits Trading Risks',
     description:
-      'Risk-focused tools — position limits, loss caps and drawdown alerts — help you limit the damage of unexpected market moves.',
+      'Risk-focused tools - position limits, loss caps and drawdown alerts - help you limit the damage of unexpected market moves.',
   },
   {
     icon: GraduationCap,
     title: 'Educational by Design',
     description:
-      'The built-in Trading Academy teaches chart reading, risk basics and strategy building — for beginners and veterans alike.',
+      'The built-in Trading Academy teaches chart reading, risk basics and strategy building - for beginners and veterans alike.',
   },
   {
     icon: RefreshCw,

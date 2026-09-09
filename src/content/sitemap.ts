@@ -1,4 +1,4 @@
-/** All static routes — used to generate the sitemap at build time. */
+/** All static routes - used to generate the sitemap at build time. */
 export const SITE_ROUTES: string[] = [
   '/',
   '/traders',

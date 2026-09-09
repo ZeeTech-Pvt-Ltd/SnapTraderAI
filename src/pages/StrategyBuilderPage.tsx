@@ -19,7 +19,7 @@ import { TerminalFrame } from '../components/ui/TerminalFrame'
 
 const BUILDER_STRUCTURE = [
   'Entry, exit and filters kept separate',
-  'Every rule stays readable — no hidden logic',
+  'Every rule stays readable - no hidden logic',
   'Vague words like “strong trend” converted into exact numbers',
   'If a rule can’t be measured, it tells you upfront',
 ]
@@ -83,7 +83,7 @@ export function StrategyBuilderPage() {
 
   // Gradient covers the tail of the heading in every language.
   const [head, tail] = splitStyledTail(
-    t('AI Strategy Builder — Say the Rule, Get the System'),
+    t('AI Strategy Builder - Say the Rule, Get the System'),
     1,
   )
 
@@ -103,7 +103,7 @@ export function StrategyBuilderPage() {
                 {head} <span className="text-gradient-brand">{tail}</span>
               </h1>
               <p className="mb-8 max-w-[540px] text-lg leading-relaxed text-muted-dark">
-                {t("Every trader has an idea. The problem is that the idea never turns into written rules. That's exactly what this AI strategy builder does — no code, no spreadsheets.")}
+                {t("Every trader has an idea. The problem is that the idea never turns into written rules. That's exactly what this AI strategy builder does - no code, no spreadsheets.")}
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button to="/get-started" size="lg" className="group">
@@ -301,7 +301,7 @@ export function StrategyBuilderPage() {
           <Reveal>
             <SectionHeader title={t('One Builder, Every Market')} />
             <p className="text-lg leading-relaxed text-muted-dark">
-              {t('Forex, crypto, indices, stocks or commodities — the logic stays the same, only the instrument changes. One AI strategy builder lets you spin up market-specific versions without starting from scratch each time.')}
+              {t('Forex, crypto, indices, stocks or commodities - the logic stays the same, only the instrument changes. One AI strategy builder lets you spin up market-specific versions without starting from scratch each time.')}
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-2">
               {MARKETS.map((m) => (
@@ -344,7 +344,7 @@ export function StrategyBuilderPage() {
           <Reveal>
             <div className="mt-14 text-center">
               <p className="mb-6 text-lg font-semibold text-ink md:text-xl">
-                {t('Write your first rule — get a working strategy in under 60 seconds.')}
+                {t('Write your first rule - get a working strategy in under 60 seconds.')}
               </p>
               <Button to="/get-started" size="lg" className="group">
                 {t('Start Free Access')}

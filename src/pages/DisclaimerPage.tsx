@@ -19,7 +19,7 @@ const SECTIONS: LegalSection[] = [
   {
     title: 'Risk Acknowledgment',
     paragraphs: [
-      'Trading Forex, CFDs, cryptocurrencies, stocks, and other derivatives involves substantial risk. Losses may exceed your initial deposit, and you may lose more than you invest. Past performance — including backtests, agent performance and platform statistics — is not indicative of future results.',
+      'Trading Forex, CFDs, cryptocurrencies, stocks, and other derivatives involves substantial risk. Losses may exceed your initial deposit, and you may lose more than you invest. Past performance - including backtests, agent performance and platform statistics - is not indicative of future results.',
     ],
   },
   {

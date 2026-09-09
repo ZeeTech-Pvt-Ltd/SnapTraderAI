@@ -13,7 +13,7 @@ export function Tools() {
       <div className="mx-auto max-w-container px-4 md:px-6">
         <Reveal>
           <SectionHeader
-            title={t('Research, Test, Decide — Six Tools Built for Traders Who Do Their Own Homework')}
+            title={t('Research, Test, Decide - Six Tools Built for Traders Who Do Their Own Homework')}
             description={t('Each tool ships with transparent data labels and clear limitations. No hype, just structured analysis.')}
           />
         </Reveal>

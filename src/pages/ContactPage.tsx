@@ -10,9 +10,9 @@ interface Channel {
   title: string
   value: string
   sub?: string
-  /** External/anchor link — renders a plain anchor */
+  /** External/anchor link - renders a plain anchor */
   href?: string
-  /** Internal route — renders a router Link */
+  /** Internal route - renders a router Link */
   to?: string
 }
 
@@ -69,7 +69,7 @@ export function ContactPage() {
       <section className="bg-deep pb-20 lg:pb-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <div className="grid items-start gap-6 lg:grid-cols-[1fr_1.4fr] lg:gap-8">
-            {/* Contact channels — one directory panel */}
+            {/* Contact channels - one directory panel */}
             <Reveal>
               <div className="overflow-hidden rounded-2xl border border-border bg-navy shadow-card">
                 {CHANNELS.map((channel, i) => {
@@ -122,7 +122,7 @@ export function ContactPage() {
 
               </div>
 
-              {/* Get in Touch — from the reference contact page */}
+              {/* Get in Touch - from the reference contact page */}
               <div className="mt-6 rounded-2xl border border-border bg-navy p-6 shadow-card">
                 <h2 className="mb-3 text-base font-bold text-ink">{t('Get in Touch')}</h2>
                 <p className="text-sm leading-relaxed text-muted-dark">
@@ -134,7 +134,7 @@ export function ContactPage() {
               </div>
             </Reveal>
 
-            {/* Form — same lead form as the Get Started page */}
+            {/* Form - same lead form as the Get Started page */}
             <Reveal delay={120}>
               <div className="rounded-2xl border border-border bg-navy p-6 shadow-card md:p-8">
                 <LeadForm

@@ -6,7 +6,7 @@
    tradvioai.com's research-terminal aesthetic) */
 
 @theme {
-  /* Brand accents — logo gradient: #00a0d0 → #00c0a0 (deepened for light UI) */
+  /* Brand accents - logo gradient: #00a0d0 → #00c0a0 (deepened for light UI) */
   --color-accent: #0090c8;
   --color-accent-teal: #00a88f;
   --color-accent-hover: #0079a8;
@@ -179,7 +179,7 @@
   }
 }
 
-/* Wide ticker tape — 4 copies, shift 25% per loop for a seamless scroll */
+/* Wide ticker tape - 4 copies, shift 25% per loop for a seamless scroll */
 @keyframes marquee25 {
   from {
     transform: translateX(0);

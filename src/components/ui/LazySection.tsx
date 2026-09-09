@@ -33,7 +33,7 @@ export function LazySection({ id, children }: { id?: string; children: ReactNode
     // Placeholder height keeps unmounted sections stacked in document flow
     // (so the observer fires progressively, not all at once). The estimate is
     // replaced by real height while still far below the viewport, so the
-    // swap is never visible. The id lives on the child section — the hash
+    // swap is never visible. The id lives on the child section - the hash
     // check above already mounts it synchronously, so anchors keep working
     // without duplicating ids.
     <div ref={ref} style={mounted ? undefined : { minHeight: '500px' }}>

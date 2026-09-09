@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { splitStyledTail } from '../../i18n'
 import { Reveal } from '../ui/Reveal'
 
-/** Slim mid-page conversion band — converts visitors who've read the
+/** Slim mid-page conversion band - converts visitors who've read the
     product sections but haven't scrolled to the bottom yet. */
 export function MidPageCta() {
   const { t } = useTranslation()
@@ -24,7 +24,7 @@ export function MidPageCta() {
                 {headingHead} <span className="text-gradient-brand">{headingTail}</span>
               </h2>
               <p className="mt-1 text-sm text-muted-dark md:text-base">
-                {t('Start free — no credit card, no deposit. Your first chart analysis in under a minute.')}
+                {t('Start free - no credit card, no deposit. Your first chart analysis in under a minute.')}
               </p>
             </div>
             <Button to="/get-started" size="lg" className="group shrink-0">

@@ -56,7 +56,7 @@ export function ThankYouPage() {
               <span className="text-gradient-brand">{t("You're In.")}</span>
             </h1>
             <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-muted-dark">
-              {t("Your details have been received and your free access is being prepared. Keep an eye on {{email}} — we'll be in touch shortly.", {
+              {t("Your details have been received and your free access is being prepared. Keep an eye on {{email}} - we'll be in touch shortly.", {
                 email: state.email || t('your inbox'),
               })}
             </p>

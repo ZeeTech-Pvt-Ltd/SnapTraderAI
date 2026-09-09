@@ -2,7 +2,7 @@ import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
 import segments from './segments.json'
 
-/** URL segment translations (path:/slug: keys) — tiny and needed
+/** URL segment translations (path:/slug: keys) - tiny and needed
     synchronously, so every language's URLs resolve regardless of which
     catalog is loaded. */
 const SEGMENTS = segments as Record<string, Record<string, string>>
@@ -23,7 +23,7 @@ export function getInitialLang(): string {
     const saved = localStorage.getItem(STORAGE_KEY)
     if (saved && SUPPORTED_LANGS.some((l) => l.code === saved)) return saved
   } catch {
-    // localStorage unavailable — keep English
+    // localStorage unavailable - keep English
   }
   return 'en'
 }
@@ -38,7 +38,7 @@ i18n.use(initReactI18next).init({
   fallbackLng: 'en',
   interpolation: { escapeValue: false },
   returnEmptyString: false,
-  // Keys are full English sentences — dots and colons are part of the text,
+  // Keys are full English sentences - dots and colons are part of the text,
   // never namespace/key separators ("Apple Inc.", "R : R", …).
   keySeparator: false,
   nsSeparator: false,
@@ -58,11 +58,11 @@ async function ensureLocale(lng: string) {
         true,
         true,
       )
-      // Catalog arrived while the language is active — refresh the UI.
+      // Catalog arrived while the language is active - refresh the UI.
       if (i18n.language === lng) await i18n.changeLanguage(lng)
     }
   } catch {
-    // Missing catalog — fall back to English keys
+    // Missing catalog - fall back to English keys
   }
 }
 
@@ -103,7 +103,7 @@ export function localizedSlug(slug: string): string {
   return SEGMENTS[i18n.language]?.[`slug:${slug}`] ?? slug
 }
 
-/** Resolves a URL slug — written in any supported language — back to its
+/** Resolves a URL slug - written in any supported language - back to its
     English slug, so /blog/<slug> links keep working across languages. */
 export function resolveLocalizedSlug(englishSlugs: string[], urlSlug: string): string | undefined {
   return englishSlugs.find((candidate) => {
@@ -157,7 +157,7 @@ export function localizedPath(path: string): string {
     .join('/')
 }
 
-/** All language variants of a path — used to register routes so every
+/** All language variants of a path - used to register routes so every
     language's URL works regardless of the active language. */
 export function pathVariants(path: string): string[] {
   return [

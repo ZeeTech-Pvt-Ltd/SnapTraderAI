@@ -31,7 +31,7 @@ export function CtaBanner() {
             <span className="text-gradient-brand">{headingTail}</span>
           </h2>
           <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-muted-dark">
-            {t('Join 10,000+ traders using SnapTrader AI — the Snap Trader platform — for clearer charts, honest signals and risk-aware decision making. Start free: no deposit, no card, no hype.')}
+            {t('Join 10,000+ traders using SnapTrader AI - the Snap Trader platform - for clearer charts, honest signals and risk-aware decision making. Start free: no deposit, no card, no hype.')}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Button to="/get-started" size="lg" className="group">
@@ -43,7 +43,7 @@ export function CtaBanner() {
             </Button>
           </div>
           <p className="mt-6 text-xs text-ink-soft">
-            {t('Trading involves significant risk of loss. Snap Trader AI provides analysis — never financial advice.')}
+            {t('Trading involves significant risk of loss. Snap Trader AI provides analysis - never financial advice.')}
           </p>
         </Reveal>
       </div>

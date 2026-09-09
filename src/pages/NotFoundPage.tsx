@@ -7,7 +7,7 @@ import { Reveal } from '../components/ui/Reveal'
 export function NotFoundPage() {
   const { t, i18n } = useTranslation()
 
-  // No SEO entry for the catch-all route — set the title here, per language.
+  // No SEO entry for the catch-all route - set the title here, per language.
   useEffect(() => {
     document.title = t('Page Not Found | SnapTrader AI')
   }, [t, i18n.language])
@@ -30,7 +30,7 @@ export function NotFoundPage() {
           {t("This Chart Doesn't Exist")}
         </h2>
         <p className="mx-auto mb-8 max-w-md text-muted-dark">
-          {t("The page you're looking for was moved, renamed, or never existed in the first place. Just like a bad trade — cut it and move on.")}
+          {t("The page you're looking for was moved, renamed, or never existed in the first place. Just like a bad trade - cut it and move on.")}
         </p>
         <div className="flex flex-wrap items-center justify-center gap-4">
           <Button to="/" size="lg" className="group">

@@ -15,7 +15,7 @@ const page = (name: string) =>
 
 // Warm the homepage chunk right away so it downloads in parallel with the
 // main bundle instead of after hydration starts (same chunk the lazy
-// route will use — no duplicate fetch).
+// route will use - no duplicate fetch).
 void pages['./pages/HomePage.tsx']()
 
 const HomePage = page('HomePage')
@@ -45,12 +45,12 @@ const StrategyBacktestingPage = page('StrategyBacktestingPage')
 const NotFoundPage = page('NotFoundPage')
 const TradingPlatformPage = page('TradingPlatformPage')
 
-/** Minimal fallback while a route chunk loads — matches the page backdrop. */
+/** Minimal fallback while a route chunk loads - matches the page backdrop. */
 function PageFallback() {
   return <div className="min-h-screen bg-deep pt-[72px]" aria-hidden="true" />
 }
 
-/** Canonical URL of the site — change to the production domain if needed. */
+/** Canonical URL of the site - change to the production domain if needed. */
 const SITE_URL = 'https://snap-traderai.com'
 
 const DEFAULT_SEO = {
@@ -66,86 +66,86 @@ const SEO: Record<string, { title: string; description: string }> = {
   '/traders': {
     title: 'AI Traders | SnapTrader AI',
     description:
-      'Browse 18 AI trading agents across Forex, Crypto, Stocks, Indices, Gold & Commodities and Futures — with strategy, AI model and performance details.',
+      'Browse 18 AI trading agents across Forex, Crypto, Stocks, Indices, Gold & Commodities and Futures - with strategy, AI model and performance details.',
   },
   '/leaderboard': {
     title: 'AI Bot Leaderboard | SnapTrader AI',
     description:
-      'Live leaderboard of Snap Trader AI agents — ranked by return, win rate, risk and drawdown across global markets.',
+      'Live leaderboard of Snap Trader AI agents - ranked by return, win rate, risk and drawdown across global markets.',
   },
   '/contact': {
     title: 'Contact | SnapTrader AI',
     description:
-      'Questions about Snap Trader AI? Reach our support team by email or live chat — we reply within 24 hours.',
+      'Questions about Snap Trader AI? Reach our support team by email or live chat - we reply within 24 hours.',
   },
   '/get-started': {
-    title: 'Get Started — Free | SnapTrader AI',
+    title: 'Get Started - Free | SnapTrader AI',
     description:
-      'Start analysing with Snap Trader AI for free. No credit card, no deposit required — register in minutes.',
+      'Start analysing with Snap Trader AI for free. No credit card, no deposit required - register in minutes.',
   },
   '/thank-you': {
     title: 'Thank You | SnapTrader AI',
-    description: 'Your details have been received — welcome to Snap Trader AI.',
+    description: 'Your details have been received - welcome to Snap Trader AI.',
   },
   '/academy': {
     title: 'Academy | SnapTrader AI',
     description:
-      'Learn to trade with AI on your side — bite-sized modules, real charts and zero jargon, from beginner to advanced.',
+      'Learn to trade with AI on your side - bite-sized modules, real charts and zero jargon, from beginner to advanced.',
   },
   '/blog': {
     title: 'Blog | SnapTrader AI',
     description:
-      'Risk, strategy, market structure and AI — articles written for traders who want to think clearly before risking capital.',
+      'Risk, strategy, market structure and AI - articles written for traders who want to think clearly before risking capital.',
   },
   '/performance-verification': {
     title: 'Performance Verification | SnapTrader AI',
     description:
-      'Live results you can audit yourself — every AI agent trade is recorded, timestamped and made public. No edits, no exceptions.',
+      'Live results you can audit yourself - every AI agent trade is recorded, timestamped and made public. No edits, no exceptions.',
   },
   '/why-choose-snaptrader-ai': {
     title: 'Why Choose SnapTrader AI | SnapTrader AI',
     description:
-      'Decisions in milliseconds, AI that learns, full transparency and risk control first — see what makes SnapTrader AI different.',
+      'Decisions in milliseconds, AI that learns, full transparency and risk control first - see what makes SnapTrader AI different.',
   },
   '/ai-trading-platform': {
     title: 'AI Trading Platform | SnapTrader AI',
     description:
-      'One platform for every market you trade — chart analysis, pattern detection, strategy testing and risk management in a single dashboard.',
+      'One platform for every market you trade - chart analysis, pattern detection, strategy testing and risk management in a single dashboard.',
   },
   '/ai-trade-analyzer': {
     title: 'AI Trade Analyzer | SnapTrader AI',
     description:
-      'Grade your setup before you risk a rupee — the AI Trade Analyzer reads your chart in seconds and tells you if the trade is worth taking.',
+      'Grade your setup before you risk a rupee - the AI Trade Analyzer reads your chart in seconds and tells you if the trade is worth taking.',
   },
   '/ai-scalp-analyzer': {
     title: 'AI Scalp Analyzer | SnapTrader AI',
     description:
-      'Read 1M & 5M setups in seconds — the AI Scalp Analyzer checks structure, momentum and volume on fast timeframes.',
+      'Read 1M & 5M setups in seconds - the AI Scalp Analyzer checks structure, momentum and volume on fast timeframes.',
   },
   '/ai-swing-trading': {
     title: 'AI Swing Trading | SnapTrader AI',
     description:
-      'Multi-day setups managed by AI — scan 4-hour and daily charts, hold across sessions, and trail stops automatically.',
+      'Multi-day setups managed by AI - scan 4-hour and daily charts, hold across sessions, and trail stops automatically.',
   },
   '/ai-strategy-builder': {
     title: 'AI Strategy Builder | SnapTrader AI',
     description:
-      'Say the rule, get the system — turn plain-English trading ideas into readable, testable strategies. No code, no spreadsheets.',
+      'Say the rule, get the system - turn plain-English trading ideas into readable, testable strategies. No code, no spreadsheets.',
   },
   '/ai-pattern-detection': {
     title: 'AI Pattern Detection | SnapTrader AI',
     description:
-      'The pattern engine watches the charts so you don’t have to — formations flagged the moment they qualify, with confidence scores.',
+      'The pattern engine watches the charts so you don’t have to - formations flagged the moment they qualify, with confidence scores.',
   },
   '/strategy-backtesting': {
     title: 'Strategy Backtesting | SnapTrader AI',
     description:
-      'Test before you risk capital — replay your rules across years of historical data with honest, out-of-sample verification.',
+      'Test before you risk capital - replay your rules across years of historical data with honest, out-of-sample verification.',
   },
   '/risk-calculator': {
     title: 'Risk Calculator | SnapTrader AI',
     description:
-      'Position size, risk and reward in one click — see your risk per trade, consecutive losses to ruin and probability of ruin.',
+      'Position size, risk and reward in one click - see your risk per trade, consecutive losses to ruin and probability of ruin.',
   },
   '/privacy-policy': {
     title: 'Privacy Policy | SnapTrader AI',
@@ -158,7 +158,7 @@ const SEO: Record<string, { title: string; description: string }> = {
   '/disclaimer': {
     title: 'Disclaimer | SnapTrader AI',
     description:
-      'SnapTrader AI content is for informational and educational purposes only — not financial advice.',
+      'SnapTrader AI content is for informational and educational purposes only - not financial advice.',
   },
   '/cookie-policy': {
     title: 'Cookie Policy | SnapTrader AI',
@@ -167,7 +167,7 @@ const SEO: Record<string, { title: string; description: string }> = {
   '/risk-disclosure': {
     title: 'Risk Disclosure | SnapTrader AI',
     description:
-      'Trading involves substantial risk — read the full risk disclosure before using the SnapTrader AI platform.',
+      'Trading involves substantial risk - read the full risk disclosure before using the SnapTrader AI platform.',
   },
 }
 
@@ -192,7 +192,7 @@ function SeoManager() {
     }
 
     // Titles and descriptions follow the selected language where a
-    // translation exists — untranslated routes fall back to the English key.
+    // translation exists - untranslated routes fall back to the English key.
     const title = t(seo.title)
     const description = t(seo.description)
     document.title = title
@@ -253,7 +253,7 @@ function CanonicalManager() {
 }
 
 /** One <Route> per language variant, so every language's URL works
-    regardless of the active language. Returns a plain array — <Routes>
+    regardless of the active language. Returns a plain array - <Routes>
     only accepts Route/React.Fragment children, not wrapper components. */
 function localizedRoutes(base: string, element: ReactNode) {
   return pathVariants(base).map((path) => (

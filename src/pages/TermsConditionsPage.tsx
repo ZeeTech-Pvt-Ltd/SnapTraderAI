@@ -20,13 +20,13 @@ const SECTIONS: LegalSection[] = [
     title: 'Risk Disclaimer',
     paragraphs: [
       'Trading Forex, CFDs, cryptocurrencies and other financial instruments involves significant risk of loss and is not suitable for all investors. All content on this website is provided for informational and educational purposes only and does not constitute financial or investment advice.',
-      'We do not guarantee profits, and past performance — including backtests, agent performance and platform statistics — does not guarantee future results. You are solely responsible for your own trading decisions.',
+      'We do not guarantee profits, and past performance - including backtests, agent performance and platform statistics - does not guarantee future results. You are solely responsible for your own trading decisions.',
     ],
   },
   {
     title: 'Limitation of Liability',
     paragraphs: [
-      'To the fullest extent permitted by law, Snap Trader AI, its affiliates, partners, and employees shall not be liable for any direct, indirect, incidental, special, or consequential damages arising from your use of — or inability to use — the website, its tools, or its content.',
+      'To the fullest extent permitted by law, Snap Trader AI, its affiliates, partners, and employees shall not be liable for any direct, indirect, incidental, special, or consequential damages arising from your use of - or inability to use - the website, its tools, or its content.',
       'If you are dissatisfied with any portion of the service, your sole and exclusive remedy is to stop using the website.',
     ],
   },
@@ -99,7 +99,7 @@ export function TermsConditionsPage() {
           .
         </p>
       }
-      note="Note: Snap Trader AI is a research and analysis platform — not a broker and not a regulated financial services firm. We do not execute trades, hold client funds, or accept deposits. Trading with any broker is subject to that broker's own terms."
+      note="Note: Snap Trader AI is a research and analysis platform - not a broker and not a regulated financial services firm. We do not execute trades, hold client funds, or accept deposits. Trading with any broker is subject to that broker's own terms."
     />
   )
 }

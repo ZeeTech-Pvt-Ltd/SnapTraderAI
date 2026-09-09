@@ -9,7 +9,7 @@ import { Reveal } from '../components/ui/Reveal'
 
 export function BlogPostPage() {
   const { slug } = useParams<{ slug: string }>()
-  // The URL slug may be in any supported language — resolve it to English.
+  // The URL slug may be in any supported language - resolve it to English.
   const englishSlug = resolveLocalizedSlug(posts.map((p) => p.slug), slug ?? '')
   const post = posts.find((p) => p.slug === englishSlug)
 
@@ -24,7 +24,7 @@ export function BlogPostPage() {
         <div className="mx-auto max-w-2xl px-4 py-24 text-center md:px-6">
           <h1 className="mb-4 text-3xl font-extrabold text-ink">Post Not Found</h1>
           <p className="mb-8 text-muted-dark">
-            That article doesn&apos;t exist — or it moved to a better stop.
+            That article doesn&apos;t exist - or it moved to a better stop.
           </p>
           <Button to="/blog" size="lg">
             Back to Blog
@@ -96,7 +96,7 @@ export function BlogPostPage() {
               </h2>
               <p className="mb-6 text-sm text-muted-dark">
                 Grade your next setup, test your strategy or read the live
-                leaderboard — free to start.
+                leaderboard - free to start.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-4">
                 <Button to="/get-started" size="lg" className="group">

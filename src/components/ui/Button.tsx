@@ -5,7 +5,7 @@ import { localizedPath } from '../../i18n'
 interface ButtonProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
   variant?: 'primary' | 'outline' | 'ghost'
   size?: 'sm' | 'md' | 'lg'
-  /** Router destination — renders a client-side Link when provided */
+  /** Router destination - renders a client-side Link when provided */
   to?: string
   children: ReactNode
 }

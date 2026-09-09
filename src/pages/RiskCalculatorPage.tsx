@@ -57,7 +57,7 @@ const FAQS = [
   {
     q: 'What is risk of ruin in trading?',
     answer:
-      'Risk of ruin is the probability that a run of losing trades drains your account before a recovery can happen. It grows sharply with position size — the calculator above shows your exposure for each risk level, so you can keep it in the conservative zone.',
+      'Risk of ruin is the probability that a run of losing trades drains your account before a recovery can happen. It grows sharply with position size - the calculator above shows your exposure for each risk level, so you can keep it in the conservative zone.',
   },
 ]
 
@@ -178,7 +178,7 @@ export function RiskCalculatorPage() {
                     <div className="mt-1 flex justify-between font-mono text-[10px] text-ink-soft">
                       <span>0.5%</span>
                       <span className={`rounded-full border px-2 py-0.5 font-bold ${guide.cls}`}>
-                        {riskPct}% — {t(guide.label).toLowerCase()}
+                        {riskPct}% - {t(guide.label).toLowerCase()}
                       </span>
                       <span>20%</span>
                     </div>
@@ -209,7 +209,7 @@ export function RiskCalculatorPage() {
                       />
                     </div>
                     <p className="mt-1 font-mono text-[10px] text-ink-soft">
-                      {t('Typing here adjusts the risk % above — they stay in sync.')}
+                      {t('Typing here adjusts the risk % above - they stay in sync.')}
                     </p>
                   </div>
 
@@ -218,10 +218,10 @@ export function RiskCalculatorPage() {
                       {t('Risk-per-trade guide')}
                     </p>
                     <div className="space-y-1.5 font-mono text-[11px]">
-                      <p className="text-success">{t('≤4% — conservative')}</p>
-                      <p className="text-warning">{t('4–8% — moderate')}</p>
-                      <p className="text-danger">{t('8–12% — aggressive')}</p>
-                      <p className="font-bold text-danger">{t('>12% — extreme')}</p>
+                      <p className="text-success">{t('≤4% - conservative')}</p>
+                      <p className="text-warning">{t('4–8% - moderate')}</p>
+                      <p className="text-danger">{t('8–12% - aggressive')}</p>
+                      <p className="font-bold text-danger">{t('>12% - extreme')}</p>
                     </div>
                   </div>
                 </div>
@@ -247,7 +247,7 @@ export function RiskCalculatorPage() {
 
                   <div className="rounded-xl border border-border bg-[#F4F8FC] p-4">
                     <p className="mb-3 text-[10px] font-bold uppercase tracking-wider text-ink-soft">
-                      {t('Probability of ruin — chance of {{n}} straight losses within 100 trades', { n: lossesToBlow })}
+                      {t('Probability of ruin - chance of {{n}} straight losses within 100 trades', { n: lossesToBlow })}
                     </p>
                     <div className="space-y-2">
                       {ruinProbs.map((r) => (

@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { ChevronDown } from 'lucide-react'
 import { SUPPORTED_LANGS } from '../i18n'
 
-/** Inline SVG country flags — Windows/Chrome don't render flag emojis. */
+/** Inline SVG country flags - Windows/Chrome don't render flag emojis. */
 function Flag({ code }: { code: string }) {
   const common = {
     width: 20,

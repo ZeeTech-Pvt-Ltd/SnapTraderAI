@@ -10,7 +10,7 @@ export function Stats() {
     <section className="bg-deep py-20 lg:py-28">
       <div className="mx-auto max-w-container px-4 md:px-6">
         <Reveal>
-          {/* Soft brand-tinted panel — same card language as the rest of the site */}
+          {/* Soft brand-tinted panel - same card language as the rest of the site */}
           <div
             className="relative overflow-hidden rounded-3xl border border-border px-6 py-14 shadow-card md:px-12"
             style={{
@@ -34,7 +34,7 @@ export function Stats() {
                 className="mx-auto mb-5 h-1 w-16 rounded-full gradient-brand"
               />
               <p className="text-base leading-relaxed text-ink-soft md:text-lg">
-                {t('Key platform figures — for context, not promises.')}
+                {t('Key platform figures - for context, not promises.')}
               </p>
             </div>
 
@@ -59,7 +59,7 @@ export function Stats() {
             </div>
 
             <p className="relative z-10 mx-auto mt-10 max-w-2xl text-center text-xs italic text-ink-soft">
-              {t('Statistics are for context only. They describe the platform — not a promise of trading results. Past data, backtests and industry statistics do not guarantee future performance.')}
+              {t('Statistics are for context only. They describe the platform - not a promise of trading results. Past data, backtests and industry statistics do not guarantee future performance.')}
             </p>
           </div>
         </Reveal>

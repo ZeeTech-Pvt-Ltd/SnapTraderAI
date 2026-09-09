@@ -27,7 +27,7 @@ export function BlogPage() {
               The SnapTrader <span className="text-gradient-brand">Blog</span>
             </h1>
             <p className="max-w-2xl text-lg leading-relaxed text-muted-dark">
-              Risk, strategy, market structure and AI — written for traders who
+              Risk, strategy, market structure and AI - written for traders who
               want to think clearly before they risk capital.
             </p>
           </Reveal>
@@ -81,7 +81,7 @@ export function BlogPage() {
           <Reveal>
             <div className="mt-14 text-center">
               <p className="mb-6 text-muted-dark">
-                New articles every week — subscribe through the Academy or
+                New articles every week - subscribe through the Academy or
                 follow the newsletter.
               </p>
               <Button to="/academy" size="lg" className="group">

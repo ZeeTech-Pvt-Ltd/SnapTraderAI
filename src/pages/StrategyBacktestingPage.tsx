@@ -45,7 +45,7 @@ const NUMBERS = [
 ]
 
 const HONESTY = [
-  'Out-of-sample split — build on one period, validate on data you never touched',
+  'Out-of-sample split - build on one period, validate on data you never touched',
   'Walk-forward testing to check the edge survives changing market conditions',
   'Monte Carlo runs that reshuffle trade order and stress the equity curve',
   'Look-ahead protection, so no bar ever uses information it could not have had',
@@ -104,10 +104,10 @@ export function StrategyBacktestingPage() {
                 {head} <span className="text-gradient-brand">{tail}</span>
               </h1>
               <p className="mb-3 text-lg font-semibold leading-relaxed text-ink">
-                {t('Test your rules against real market history — before your capital is on the line.')}
+                {t('Test your rules against real market history - before your capital is on the line.')}
               </p>
               <p className="mb-8 max-w-[540px] text-lg leading-relaxed text-muted-dark">
-                {t('A strategy is only an opinion until the data agrees with it. Strategy backtesting replays your exact entry, exit and risk rules across years of historical price action, so you can see how the system would have behaved through rallies, chop and crashes — without paying for the lesson in real money.')}
+                {t('A strategy is only an opinion until the data agrees with it. Strategy backtesting replays your exact entry, exit and risk rules across years of historical price action, so you can see how the system would have behaved through rallies, chop and crashes - without paying for the lesson in real money.')}
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button to="/get-started" size="lg" className="group">
@@ -354,7 +354,7 @@ export function StrategyBacktestingPage() {
               description={t('Backtesting does not predict the future. What it does is remove the strategies that never worked in the first place, and hand you a benchmark to measure live performance against.')}
             />
             <p className="mb-8 text-lg font-semibold leading-relaxed text-ink md:text-xl">
-              {t('Expect a little slippage between test and live results — a system that stays close to its backtested numbers is one you can scale with confidence.')}
+              {t('Expect a little slippage between test and live results - a system that stays close to its backtested numbers is one you can scale with confidence.')}
             </p>
             <Button to="/get-started" size="lg" className="group">
               {t('Test Your Strategy Free')}

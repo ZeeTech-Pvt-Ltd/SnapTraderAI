@@ -8,7 +8,7 @@ export function TrustStrip() {
   return (
     <section className="border-b border-border bg-navy py-6 md:py-8">
       <div className="mx-auto max-w-container px-4 md:px-6">
-        {/* 1 col on phones, 3 equal columns from tablet up — one per item */}
+        {/* 1 col on phones, 3 equal columns from tablet up - one per item */}
         <div className="grid grid-cols-1 gap-x-6 gap-y-5 sm:grid-cols-3">
           {trustStrip.map((item, i) => (
             <Reveal key={t(item.title)} delay={i * 80}>

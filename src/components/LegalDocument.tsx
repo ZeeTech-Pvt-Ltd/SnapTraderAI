@@ -76,7 +76,7 @@ export function LegalDocument({
         </div>
       </section>
 
-      {/* Document body — full-width white card */}
+      {/* Document body - full-width white card */}
       <section className="bg-deep pb-20 lg:pb-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <Reveal>

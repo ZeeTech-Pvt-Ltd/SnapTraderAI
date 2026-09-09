@@ -22,7 +22,7 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote:
-      'I like that every signal carries a confidence score and a data label. Buy, sell, hold — I know how strongly the AI feels. Most platforms blur these lines.',
+      'I like that every signal carries a confidence score and a data label. Buy, sell, hold - I know how strongly the AI feels. Most platforms blur these lines.',
     name: 'Priya R.',
     role: 'Forex Trader',
     rating: 4,

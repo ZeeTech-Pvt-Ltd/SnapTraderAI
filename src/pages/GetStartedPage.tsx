@@ -7,14 +7,14 @@ import { Reveal } from '../components/ui/Reveal'
 const TRUST_POINTS = [
   'Paper trading first',
   'Data labels on everything',
-  'No profit guarantees — ever',
+  'No profit guarantees - ever',
 ]
 
 export function GetStartedPage() {
   const { t } = useTranslation()
 
   // Gradient covers the tail of the heading in every language.
-  const [headingHead, headingTail] = splitStyledTail(t('Start Analysing — Free'))
+  const [headingHead, headingTail] = splitStyledTail(t('Start Analysing - Free'))
 
   return (
     <div className="bg-deep pt-[72px]">

@@ -31,7 +31,7 @@ const STEPS = [
     step: '01',
     title: 'Drop your chart.',
     description:
-      'Screenshot from TradingView, MT5, cTrader, or any platform. Stocks, forex, gold, crypto, futures — all supported.',
+      'Screenshot from TradingView, MT5, cTrader, or any platform. Stocks, forex, gold, crypto, futures - all supported.',
   },
   {
     step: '02',
@@ -56,7 +56,7 @@ const SECOND_OPINION_POINTS = [
 
 const WHY_TRADERS = [
   'No emotions, no revenge trading, no “this time it’s different”',
-  'Learn as you go — every grade explains why it scored that way',
+  'Learn as you go - every grade explains why it scored that way',
   'Build a history of graded setups and spot your own repeating mistakes',
 ]
 
@@ -83,7 +83,7 @@ export function TradeAnalyzerPage() {
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <Reveal>
               <h1 className="mb-5 max-w-[600px] text-4xl font-black leading-[1.08] tracking-tight text-ink md:text-5xl lg:text-[3.4rem]">
-                {t('AI Trade Analyzer — Grade Your Setup')}
+                {t('AI Trade Analyzer - Grade Your Setup')}
                 <br />
                 {riskHead} <span className="text-gradient-brand">{riskTail}</span>
               </h1>
@@ -91,7 +91,7 @@ export function TradeAnalyzerPage() {
                 {t("Most losing trades don't fail at the exit. They fail at the entry.")}
               </p>
               <p className="mb-8 max-w-[540px] text-lg leading-relaxed text-muted-dark">
-                {t('Our AI trade analyzer reads your chart in seconds and tells you whether the setup actually earned your money — or whether you just talked yourself into it.')}
+                {t('Our AI trade analyzer reads your chart in seconds and tells you whether the setup actually earned your money - or whether you just talked yourself into it.')}
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button to="/get-started" size="lg" className="group">
@@ -167,13 +167,13 @@ export function TradeAnalyzerPage() {
                         {t('The Bear Case')}
                       </p>
                       <p className="text-[11px] leading-relaxed text-muted-dark">
-                        {t('Momentum divergence on RSI (30m) suggests the breakout may fade. If price closes below 1.0804, the setup is invalid — walk away.')}
+                        {t('Momentum divergence on RSI (30m) suggests the breakout may fade. If price closes below 1.0804, the setup is invalid - walk away.')}
                       </p>
                     </div>
 
                     <div className="flex items-center justify-between rounded-md border border-success/30 bg-success/5 p-3">
                       <p className="font-mono text-[10px] font-bold text-success">
-                        {t('VERDICT · TAKE IT — RISK CAPPED AT 1%')}
+                        {t('VERDICT · TAKE IT - RISK CAPPED AT 1%')}
                       </p>
                       <p className="font-mono text-[9px] text-ink-soft/60">SNAP-7741</p>
                     </div>
@@ -185,7 +185,7 @@ export function TradeAnalyzerPage() {
         </div>
       </section>
 
-      {/* What Every Analysis Gives You — checklist report */}
+      {/* What Every Analysis Gives You - checklist report */}
       <section className="border-y border-border bg-navy py-20 lg:py-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
@@ -195,7 +195,7 @@ export function TradeAnalyzerPage() {
                 align="left"
                 className="mb-0"
                 title={t('What Every Analysis Gives You')}
-                description={t('Every chart gets the same full report — four checks, every single time. No partial reports, no vague hunches.')}
+                description={t('Every chart gets the same full report - four checks, every single time. No partial reports, no vague hunches.')}
               />
               <div className="mt-6 flex flex-wrap gap-2">
                 {['Same rubric', 'Same structure', 'No vibes'].map((chip) => (

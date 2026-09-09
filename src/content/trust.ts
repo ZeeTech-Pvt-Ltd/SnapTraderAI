@@ -16,7 +16,7 @@ export const trustStrip: TrustItem[] = [
   {
     icon: Wallet,
     title: 'Your Funds Stay Yours',
-    description: 'Trades run through your own broker — we never hold your money.',
+    description: 'Trades run through your own broker - we never hold your money.',
   },
   {
     icon: ShieldAlert,
@@ -40,7 +40,7 @@ export const canCannot: CanCannotGroup = {
     'Paper trading to practise without real capital',
   ],
   cannot: [
-    'Guarantee trading profits — no technology can',
+    'Guarantee trading profits - no technology can',
     'Eliminate risk from trading',
     'Execute trades or hold client funds',
     'Provide financial or investment advice',

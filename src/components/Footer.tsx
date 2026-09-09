@@ -36,11 +36,11 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3 lg:grid-cols-5">
           {/* Brand */}
           <div className="md:col-span-2">
-            <Link to="/" aria-label="Snap Trader AI — home">
+            <Link to="/" aria-label="Snap Trader AI - home">
               <Logo />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed">
-              {t('SnapTrader AI — also known as Snap Trader AI — is an AI-powered chart analysis and trading signals platform for self-directed traders. Snap trade smarter: scan charts, detect patterns and manage risk across stocks, forex, crypto, indices, commodities and ETFs.')}
+              {t('SnapTrader AI - also known as Snap Trader AI - is an AI-powered chart analysis and trading signals platform for self-directed traders. Snap trade smarter: scan charts, detect patterns and manage risk across stocks, forex, crypto, indices, commodities and ETFs.')}
             </p>
           </div>
 
@@ -77,7 +77,7 @@ export function Footer() {
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-border py-4 text-xs">
           <p>
-            {t('© {{year}} SnapTrader AI — Snap Trader AI. All rights reserved.', {
+            {t('© {{year}} SnapTrader AI - Snap Trader AI. All rights reserved.', {
               year: new Date().getFullYear(),
             })}
           </p>

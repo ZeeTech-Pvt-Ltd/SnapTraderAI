@@ -42,19 +42,19 @@ const CAPABILITIES = [
     icon: Zap,
     title: 'Real-Time Market Scans',
     description:
-      'Live feeds from every connected market are scanned continuously, so emerging patterns and momentum shifts reach you the moment they form — no delay, no guessing.',
+      'Live feeds from every connected market are scanned continuously, so emerging patterns and momentum shifts reach you the moment they form - no delay, no guessing.',
   },
   {
     icon: PlayCircle,
     title: 'Automated Strategy Execution',
     description:
-      'Set your rules once and let the platform follow them across all your markets, day and night. The system works your hours — you just define the approach.',
+      'Set your rules once and let the platform follow them across all your markets, day and night. The system works your hours - you just define the approach.',
   },
   {
     icon: ShieldCheck,
     title: 'Risk Limits on Every Position',
     description:
-      'Stop-losses, per-trade risk caps and drawdown guards are attached to every position by default. Your capital stays with your broker — the platform never touches it.',
+      'Stop-losses, per-trade risk caps and drawdown guards are attached to every position by default. Your capital stays with your broker - the platform never touches it.',
   },
   {
     icon: BarChart3,
@@ -68,17 +68,17 @@ const STEPS = [
   {
     title: 'Open Your Free Account',
     description:
-      'Signup takes minutes and costs nothing — there is no subscription fee to access the platform.',
+      'Signup takes minutes and costs nothing - there is no subscription fee to access the platform.',
   },
   {
     title: 'Fund Your Broker Account',
     description:
-      'Live trading starts with at least £250 of your own capital, held with your broker. It’s your money — not a fee to us.',
+      'Live trading starts with at least £250 of your own capital, held with your broker. It’s your money - not a fee to us.',
   },
   {
     title: 'Link Your Broker',
     description:
-      'Connect Snap Trader AI to your existing broker or exchange. Nothing moves — your funds stay exactly where they are.',
+      'Connect Snap Trader AI to your existing broker or exchange. Nothing moves - your funds stay exactly where they are.',
   },
   {
     title: 'Switch the AI On',
@@ -89,19 +89,19 @@ const STEPS = [
 
 const AI_VS_MANUAL = [
   {
-    title: 'With Snap Trader AI — A partner that never clocks off.',
+    title: 'With Snap Trader AI - A partner that never clocks off.',
     points: [
-      'Watches every connected market continuously — no fatigue, no distraction',
-      'Applies your rules identically on every signal — no emotional exceptions',
+      'Watches every connected market continuously - no fatigue, no distraction',
+      'Applies your rules identically on every signal - no emotional exceptions',
       'Tracks dozens of markets at once, in real time',
       'Tests every idea on historical data before it touches live capital',
       'Enforces stop-losses and risk caps automatically',
-      'Follows you to web, iOS and Android — your dashboard everywhere',
+      'Follows you to web, iOS and Android - your dashboard everywhere',
     ],
     ai: true,
   },
   {
-    title: 'Going it alone — Good instincts, limited hours.',
+    title: 'Going it alone - Good instincts, limited hours.',
     points: [
       'Only sees the markets open while you are at your screen',
       'Decisions can drift when fear or excitement take over',
@@ -133,7 +133,7 @@ const FAQS = [
   {
     q: 'Can I use it on my phone?',
     answer:
-      'Yes — the web, iOS and Android versions stay in sync, so your positions and alerts travel with you.',
+      'Yes - the web, iOS and Android versions stay in sync, so your positions and alerts travel with you.',
   },
 ]
 
@@ -164,11 +164,11 @@ export function TradingPlatformPage() {
                 {heroHead} <span className="text-gradient-brand">{heroTail}</span>
               </h1>
               <p className="mb-8 max-w-[540px] text-lg leading-relaxed text-muted-dark">
-                {t('Snap Trader AI brings chart analysis, pattern detection, strategy testing and risk management into a single dashboard — so you can research, test and trade with discipline across stocks, crypto, forex, commodities, indices, ETFs and CFDs.')}
+                {t('Snap Trader AI brings chart analysis, pattern detection, strategy testing and risk management into a single dashboard - so you can research, test and trade with discipline across stocks, crypto, forex, commodities, indices, ETFs and CFDs.')}
               </p>
               <div className="mb-8 flex flex-wrap gap-4">
                 <Button to="/get-started" size="lg" className="group">
-                  {t('Start Free — No Platform Fee')}
+                  {t('Start Free - No Platform Fee')}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </Button>
                 <Button to="#steps" variant="outline" size="lg">
@@ -197,7 +197,7 @@ export function TradingPlatformPage() {
                   style={{ background: 'radial-gradient(ellipse, rgb(0 180 230 / 0.14) 0%, transparent 70%)' }}
                 />
                 <TerminalFrame
-                  title={t('Snap Trader AI — Command Center')}
+                  title={t('Snap Trader AI - Command Center')}
                   titleExtra={
                     <span className="flex items-center gap-1.5 rounded-full bg-success/10 px-2.5 py-1 font-mono text-[9px] font-bold text-success">
                       <span className="relative flex h-1.5 w-1.5">
@@ -230,7 +230,7 @@ export function TradingPlatformPage() {
                         <div>
                           <p className="font-mono text-sm font-extrabold text-ink">BTC / USD</p>
                           <p className="font-mono text-[9px] text-ink-soft">
-                            {t('Bitcoin — 1H chart · $67,420 · +2.41% today')}
+                            {t('Bitcoin - 1H chart · $67,420 · +2.41% today')}
                           </p>
                         </div>
                         <div className="flex gap-1.5">
@@ -300,7 +300,7 @@ export function TradingPlatformPage() {
                       </div>
 
                       <p className="text-center font-mono text-[9px] text-ink-soft/60">
-                        {t('WATCHLIST · SIGNALS · RISK — ONE DASHBOARD')}
+                        {t('WATCHLIST · SIGNALS · RISK - ONE DASHBOARD')}
                       </p>
                     </div>
                   </div>
@@ -332,7 +332,7 @@ export function TradingPlatformPage() {
           <Reveal>
             <SectionHeader
               title={t('A Toolkit for Serious Traders')}
-              description={t('Four capabilities, one dashboard — built to work together.')}
+              description={t('Four capabilities, one dashboard - built to work together.')}
             />
           </Reveal>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -363,7 +363,7 @@ export function TradingPlatformPage() {
           <Reveal>
             <SectionHeader
               title={t('From Signup to Your First Live Trade')}
-              description={t('Four short steps — most traders finish in under a day.')}
+              description={t('Four short steps - most traders finish in under a day.')}
             />
           </Reveal>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-4 md:gap-4">
@@ -464,15 +464,15 @@ export function TradingPlatformPage() {
                 align="left"
                 className="mb-0"
                 title={t('Every Device. One Dashboard.')}
-                description={t('Your portfolio, signals and strategies sync across web, iOS and Android — check in from anywhere, adjust anything in seconds.')}
+                description={t('Your portfolio, signals and strategies sync across web, iOS and Android - check in from anywhere, adjust anything in seconds.')}
               />
             </Reveal>
             <Reveal delay={120}>
               <div className="space-y-3">
                 {[
-                  'iOS App — available on the App Store',
-                  'Android App — available on Google Play',
-                  'Web platform — full-featured browser access',
+                  'iOS App - available on the App Store',
+                  'Android App - available on Google Play',
+                  'Web platform - full-featured browser access',
                 ].map((item) => (
                   <div
                     key={item}
@@ -553,10 +553,10 @@ export function TradingPlatformPage() {
               {ctaHead} <span className="text-gradient-brand">{ctaTail}</span>
             </h2>
             <p className="mb-8 text-muted-dark">
-              {t('Create your account free — no platform fees, no pressure.')}
+              {t('Create your account free - no platform fees, no pressure.')}
             </p>
             <Button to="/get-started" size="lg" className="group">
-              {t('Start Free — No Platform Fee')}
+              {t('Start Free - No Platform Fee')}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Button>
           </Reveal>

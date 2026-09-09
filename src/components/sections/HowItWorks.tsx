@@ -8,7 +8,7 @@ import { TerminalFrame } from '../ui/TerminalFrame'
 const STEPS = [
   {
     title: 'Upload Your Chart',
-    description: 'Screenshot any chart or pick a market — stocks, forex, crypto, indices and more.',
+    description: 'Screenshot any chart or pick a market - stocks, forex, crypto, indices and more.',
   },
   {
     title: 'AI Detects Patterns',
@@ -20,7 +20,7 @@ const STEPS = [
   },
   {
     title: 'You Stay in Control',
-    description: 'Execution happens via your own broker — the platform never touches your funds.',
+    description: 'Execution happens via your own broker - the platform never touches your funds.',
   },
 ]
 
@@ -33,7 +33,7 @@ export function HowItWorks() {
       <div className="mx-auto max-w-container px-4 md:px-6">
         <Reveal>
           <SectionHeader
-            title={t('See It in Action — Four Steps, Full Transparency')}
+            title={t('See It in Action - Four Steps, Full Transparency')}
             description={t('From chart to signal in seconds. Follow the pipeline and watch the data labels every step of the way.')}
           />
         </Reveal>
@@ -116,7 +116,7 @@ export function HowItWorks() {
                     </span>
                     <div className="min-w-0">
                       <p className="font-mono text-[10px] font-bold text-ink">
-                        {t('CHART UPLOADED — EUR/USD · 1H')}
+                        {t('CHART UPLOADED - EUR/USD · 1H')}
                       </p>
                       <p className="font-mono text-[9px] text-ink-soft">
                         {t('Screenshot received · 3840×2160 · PNG')}
@@ -177,7 +177,7 @@ export function HowItWorks() {
                       </span>
                       <div className="min-w-0 flex-1">
                         <p className="font-mono text-[10px] font-bold text-ink">
-                          {t('SIGNAL READY — BUY · 87% CONFIDENCE')}
+                          {t('SIGNAL READY - BUY · 87% CONFIDENCE')}
                         </p>
                         <p className="font-mono text-[9px] text-ink-soft">
                           {t('Entry 1.0842 · Exit 1.0918 · Stop 1.0804 · R:R 1:2.1')}
@@ -191,7 +191,7 @@ export function HowItWorks() {
                     </div>
                     {active >= 2 && (
                       <p className="mt-2 rounded-md bg-success/10 px-2.5 py-1.5 font-mono text-[8px] text-success/80">
-                        {t('Signal is an observation — not financial advice. Verify before acting.')}
+                        {t('Signal is an observation - not financial advice. Verify before acting.')}
                       </p>
                     )}
                   </div>
@@ -213,7 +213,7 @@ export function HowItWorks() {
                     </span>
                     <div className="min-w-0 flex-1">
                       <p className="font-mono text-[10px] font-bold text-ink">
-                        {t('EXECUTION — VIA YOUR BROKER')}
+                        {t('EXECUTION - VIA YOUR BROKER')}
                       </p>
                       <p className="font-mono text-[9px] text-ink-soft">
                         {t('Execution: manual (your control) · Snap Trader AI never holds funds')}

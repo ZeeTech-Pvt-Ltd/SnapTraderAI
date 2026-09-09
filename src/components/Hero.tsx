@@ -7,8 +7,8 @@ import { HeroTerminal } from './HeroTerminal'
 const HERO_BULLETS = [
   'Paper trading first',
   'Data labels on everything',
-  'No profit guarantees — ever',
-  'Start free — snap trade smarter',
+  'No profit guarantees - ever',
+  'Start free - snap trade smarter',
 ]
 
 export function Hero() {
@@ -17,7 +17,7 @@ export function Hero() {
   // Split the caption so the final word keeps its accent styling in every
   // language (the translated sentence is one i18n key).
   const [captionHead, captionTail] = splitStyledTail(
-    t('The real platform shows live data, confidence labels and risk warnings at every step — always.'),
+    t('The real platform shows live data, confidence labels and risk warnings at every step - always.'),
   )
 
   return (

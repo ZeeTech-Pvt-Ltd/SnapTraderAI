@@ -20,7 +20,7 @@ export function MarketTicker() {
               align="left"
               className="mb-0"
               title={t('Multi-Market Coverage, One Dashboard')}
-              description={t('Every market shows its data label — live or delayed — right next to the price.')}
+              description={t('Every market shows its data label - live or delayed - right next to the price.')}
             />
             <div className="flex items-center gap-1.5 pb-1">
               {FILTERS.map((f) => (
@@ -77,7 +77,7 @@ export function MarketTicker() {
         </Reveal>
         <Reveal>
           <p className="mt-5 text-center text-xs text-ink-soft">
-            {t('Prices shown for illustration — real platform labels every feed with its source and delay period.')}
+            {t('Prices shown for illustration - real platform labels every feed with its source and delay period.')}
           </p>
         </Reveal>
       </div>

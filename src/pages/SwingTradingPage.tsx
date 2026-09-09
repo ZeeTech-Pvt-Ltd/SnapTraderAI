@@ -22,7 +22,7 @@ import { TerminalFrame } from '../components/ui/TerminalFrame'
 const WHAT_AI_DOES = [
   'Scans hundreds of markets for trend shifts, structure breaks, and clean entry zones',
   'Fixes entry, invalidation, and target levels before the position goes live',
-  'Holds the trade across sessions — overnight financing and weekend gaps included',
+  'Holds the trade across sessions - overnight financing and weekend gaps included',
   'Trails the stop as the swing matures instead of leaving it parked',
   'Closes the trade the moment the original thesis is invalid',
 ]
@@ -77,7 +77,7 @@ export function SwingTradingPage() {
                 {heroHead} <span className="text-gradient-brand">{heroTail}</span>
               </h1>
               <p className="mb-8 max-w-[540px] text-lg leading-relaxed text-muted-dark">
-                {t('Trades that run for days, not seconds. Our AI reads the higher timeframes, builds the plan, and stays with the position until the setup plays out — or breaks.')}
+                {t('Trades that run for days, not seconds. Our AI reads the higher timeframes, builds the plan, and stays with the position until the setup plays out - or breaks.')}
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button to="/get-started" size="lg" className="group">
@@ -201,7 +201,7 @@ export function SwingTradingPage() {
         </div>
       </section>
 
-      {/* What the AI Actually Does — pipeline */}
+      {/* What the AI Actually Does - pipeline */}
       <section className="bg-deep py-20 lg:py-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <Reveal>
@@ -211,7 +211,7 @@ export function SwingTradingPage() {
             {WHAT_AI_DOES.map((step, i) => (
               <Reveal key={step} delay={i * 80}>
                 <div className="relative flex items-start gap-6 pb-10">
-                  {/* Connector line — runs from circle bottom to next circle top */}
+                  {/* Connector line - runs from circle bottom to next circle top */}
                   {i < WHAT_AI_DOES.length - 1 && (
                     <span
                       aria-hidden="true"

@@ -34,17 +34,17 @@ const LEVELS = [
   {
     track: 'TRACK 01',
     icon: BookOpen,
-    title: 'Beginner — Foundations',
+    title: 'Beginner - Foundations',
     points: [
       'How markets actually move: buyers, sellers, liquidity',
-      'Order types, spreads and leverage — and what each one costs you',
+      'Order types, spreads and leverage - and what each one costs you',
       'Reading candles and timeframes without overthinking',
     ],
   },
   {
     track: 'TRACK 02',
     icon: TrendingUp,
-    title: 'Intermediate — Strategy',
+    title: 'Intermediate - Strategy',
     points: [
       'Support, resistance and trend structure',
       'Building one repeatable, rule-based setup',
@@ -54,11 +54,11 @@ const LEVELS = [
   {
     track: 'TRACK 03',
     icon: Award,
-    title: 'Advanced — Edge',
+    title: 'Advanced - Edge',
     points: [
       'Backtesting a strategy before real money touches it',
       'Psychology: drawdowns, patience, discipline',
-      'Using AI signals as confirmation — never as a crutch',
+      'Using AI signals as confirmation - never as a crutch',
     ],
   },
 ]
@@ -90,7 +90,7 @@ export function AcademyPage() {
 
   // Gradient covers the tail of each headline in every language.
   const [heroHead, heroTail] = splitStyledTail(
-    t('Trading Academy — Learn to Trade, with AI on Your Side'),
+    t('Trading Academy - Learn to Trade, with AI on Your Side'),
     4,
   )
   const [ctaHead, ctaTail] = splitStyledTail(
@@ -117,7 +117,7 @@ export function AcademyPage() {
                 {t('Short lessons. Real charts. Zero jargon.')}
               </p>
               <p className="mb-8 max-w-[560px] text-lg leading-relaxed text-muted-dark">
-                {t('Go from “what even is a candlestick?” to reading market structure with confidence — at your own pace.')}
+                {t('Go from “what even is a candlestick?” to reading market structure with confidence - at your own pace.')}
               </p>
               <Button to="/get-started" size="lg" className="group">
                 {t('Start Free')}
@@ -305,7 +305,7 @@ export function AcademyPage() {
         </div>
       </section>
 
-      {/* Built for Real Beginners — tinted panel */}
+      {/* Built for Real Beginners - tinted panel */}
       <section className="border-t border-border bg-navy py-20 lg:py-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <Reveal>

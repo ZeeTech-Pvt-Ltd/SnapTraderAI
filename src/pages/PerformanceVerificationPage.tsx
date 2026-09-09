@@ -16,7 +16,7 @@ import { SectionHeader } from '../components/ui/SectionHeader'
 import { TerminalFrame } from '../components/ui/TerminalFrame'
 
 const WHY_EXISTS = [
-  'Results come from live, funded accounts — never demo, never simulated',
+  'Results come from live, funded accounts - never demo, never simulated',
   'Every position is logged the moment it opens, not after it closes',
   'Losing agents stay visible alongside winning ones',
   'Nothing here sits behind a signup form',
@@ -50,14 +50,14 @@ const FOUR_LAYERS = [
 ]
 
 const BADGE_REQUIREMENTS = [
-  'Minimum 90 days of continuous live trading — no pauses, no restarts',
+  'Minimum 90 days of continuous live trading - no pauses, no restarts',
   'A minimum trade count, so results can’t be one lucky position',
   'At least one drawdown period survived and documented',
   'Full history published from day one, not from the point performance improved',
 ]
 
 const NUMBERS_PUBLISHED = [
-  'Net return, gross return and fees — separated, never blended into one flattering figure',
+  'Net return, gross return and fees - separated, never blended into one flattering figure',
   'Maximum drawdown, plus the exact date it happened',
   'Win rate, and average win measured against average loss',
   'Profit factor and Sharpe ratio',
@@ -122,7 +122,7 @@ export function PerformanceVerificationPage() {
                 {t('Anyone can post a screenshot. We publish the ledger.')}
               </p>
               <p className="mb-8 max-w-[560px] text-lg leading-relaxed text-muted-dark">
-                {t('Every trade our AI agents place is recorded, timestamped and made public — the wins, the losses, and everything in between. No edits. No exceptions.')}
+                {t('Every trade our AI agents place is recorded, timestamped and made public - the wins, the losses, and everything in between. No edits. No exceptions.')}
               </p>
               <Button to="/leaderboard" size="lg" className="group">
                 {t('View the Live Leaderboard')}
@@ -347,11 +347,11 @@ export function PerformanceVerificationPage() {
         </div>
       </section>
 
-      {/* Verify It Yourself — Three Steps */}
+      {/* Verify It Yourself - Three Steps */}
       <section className="border-t border-border bg-deep py-20 lg:py-28">
         <div className="mx-auto max-w-container px-4 md:px-6">
           <Reveal>
-            <SectionHeader title={t('Verify It Yourself — Three Steps')} />
+            <SectionHeader title={t('Verify It Yourself - Three Steps')} />
           </Reveal>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-4">
             {VERIFY_STEPS.map((s, i) => (
@@ -384,7 +384,7 @@ export function PerformanceVerificationPage() {
           </div>
           <Reveal>
             <p className="mx-auto mt-12 max-w-2xl text-center text-base font-semibold leading-relaxed text-ink md:text-lg">
-              {t("Two separate sources. Identical numbers. If they ever disagree, the independent record is the one that counts — and we'll say so publicly.")}
+              {t("Two separate sources. Identical numbers. If they ever disagree, the independent record is the one that counts - and we'll say so publicly.")}
             </p>
           </Reveal>
         </div>

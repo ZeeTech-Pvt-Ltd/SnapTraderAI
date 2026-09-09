@@ -23,13 +23,13 @@ const SECTIONS: LegalSection[] = [
       'AI-generated analysis, signals, and predictions can be incorrect.',
       'Pattern recognition and historical data do not predict future price movements.',
       'Past performance, backtests, and simulations do not guarantee future results.',
-      'Every signal includes a confidence score — treat it as a research input, not a certainty.',
+      'Every signal includes a confidence score - treat it as a research input, not a certainty.',
     ],
   },
   {
     title: 'Market Volatility',
     paragraphs: [
-      'Financial markets can move rapidly and unpredictably. Price gaps, flash crashes, and periods of extreme volatility occur regularly — particularly in cryptocurrency markets, which operate 24/7 with no circuit breakers. A stop-loss order may not protect you at the exact price you expect during such events.',
+      'Financial markets can move rapidly and unpredictably. Price gaps, flash crashes, and periods of extreme volatility occur regularly - particularly in cryptocurrency markets, which operate 24/7 with no circuit breakers. A stop-loss order may not protect you at the exact price you expect during such events.',
     ],
   },
   {
@@ -41,13 +41,13 @@ const SECTIONS: LegalSection[] = [
   {
     title: 'Not Financial Advice',
     paragraphs: [
-      'Snap Trader AI is a market research and analysis platform — not a broker, financial advisor, or investment service. Nothing on this site constitutes a recommendation or solicitation to buy or sell any financial instrument. All trading decisions are yours alone.',
+      'Snap Trader AI is a market research and analysis platform - not a broker, financial advisor, or investment service. Nothing on this site constitutes a recommendation or solicitation to buy or sell any financial instrument. All trading decisions are yours alone.',
     ],
   },
   {
     title: 'Data Labels',
     paragraphs: [
-      'All data on our platform is clearly labelled: Live, Delayed, Backtested, or Illustrative. Verify the label before acting on any information. Delayed data may not reflect current market conditions, and illustrative examples are demonstrations — not real results.',
+      'All data on our platform is clearly labelled: Live, Delayed, Backtested, or Illustrative. Verify the label before acting on any information. Delayed data may not reflect current market conditions, and illustrative examples are demonstrations - not real results.',
     ],
   },
   {

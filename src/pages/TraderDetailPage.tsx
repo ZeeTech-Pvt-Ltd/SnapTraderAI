@@ -265,7 +265,7 @@ export function TraderDetailPage() {
               </div>
             </div>
             <p className="mt-3 text-center font-mono text-[10px] text-ink-soft/70">
-              {t('Demo trade history — seeded deterministically per agent.')}
+              {t('Demo trade history - seeded deterministically per agent.')}
             </p>
           </Reveal>
         </div>
