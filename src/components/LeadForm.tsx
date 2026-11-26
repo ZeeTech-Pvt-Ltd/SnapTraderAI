@@ -15,7 +15,7 @@ interface LeadFormProps {
 }
 
 /** Backend that receives the lead (user-provided mail handler). */
-const LEAD_ENDPOINT = 'https://quantryxtech.com/homeMailAction.php'
+const LEAD_ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
