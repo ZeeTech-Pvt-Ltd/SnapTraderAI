@@ -172,6 +172,7 @@ export function LeadForm({ submitLabel, formHeading, formName }: LeadFormProps) 
         phone,
         password: generatePassword(),
         offerName: 'SnapTraderAI-Site',
+        offerWebsite: window.location.href,
         source_page: window.location.pathname,
         form_name: formName,
         utm_source: utm.get('utm_source') ?? '',
